@@ -18,40 +18,36 @@
 | | |
 |---|---|
 | Power | Aisling Duval — pledged |
-| Rank | **56** (`PowerplayRank`, 22 Nov 2026 21:10 UTC) |
-| Merits | **428,222** (`PowerplayMerits`, 22 Nov 2026 21:37 UTC) |
+| Rank | **63** (`PowerplayRank`, 2 Dec 2026 16:03 UTC) |
+| Merits | **481,440** (`PowerplayMerits`, 2 Dec 2026 16:03 UTC) |
 | Target | ✔ **Rank 34 reached 7 Nov 2026 11:37** (≈247,000 merits) — Prismatic Shields unlocked for Phase 4 (§5.4). No next rank target set yet |
 
 ---
 
-## 1. THIS WEEK — tick of Thursday 19 November 2026
+## 1. THIS WEEK — tick of Thursday 26 November 2026
 
 *Reset at every Thursday tick: delete last week's rows, after moving each result into its card's
-Stats line (§4).* The 29 Oct week (5 of 5), the 5 Nov week (4 paid) and the **12 Nov week (4 of
-5: holoscreens 4.6, classified data 4.8, association/political 4.11, malware 4.14 — the rival
-kills, 4.13, never had a Power signal in Shui Wei Sector MI-S b4-3)** are already in the cards'
-Stats.
+Stats line (§4).* The 19 Nov week (**10 of 10**, Rank 56) is in the cards' Stats.
 
-***✔ Week complete, 10 of 10 — 22 Nov 21:37 UTC** (Rank 56). Fold the results into the cards'
-Stats at the 26 Nov tick, then reset this table.*
-
-*Read 22 Nov ~17:10 UTC from the Powerplay screen (screenshots), 3 d 14 h left — ten
-assignments at Rank 53, four already done. Plan the open ones in one route:
-`python tools/pp_week.py` (reads this table: **Card** gives the kind of work, **System(s)** a
-system or `reinforcement` / `undermining`, **Status** `done / target`).*
+*Read 29 Nov 21:57 UTC from the Powerplay screen (5 screenshots, HIP 7869), **3 d 9 h left**
+(ends Thu 3 Dec ≈07:00 UTC). Ten assignments, all doable in a ship; three done on 28 Nov.
+**✔ Week closed 10 of 10 on 2 Dec 16:03 UTC** — 30,000 bonus merits, 429,230 → 481,440
+(+52,210), Rank 56 → 63 (`In-Game Operations.md` §4, 29–30 Nov and 2 Dec). Plan
+the open ones: `python tools/pp_week.py` (**Card** = kind of work, **System(s)** = a system or
+`reinforcement` / `undermining` / `acquisition`, **Status** = `done / target`).*
 
 | # | Assignment | Card | System(s) | Status | Merits |
 |---|---|---|---|---|---|
-| 1 | Collect bounties (*Encaisser des primes dans le système LP 684-17*) — 3 kills, 598,069 CR, paid 22 Nov 20:56 | 4.5 | LP 684-17 | ✔ | 4,800 |
-| 2 | Scan megaships in reinforcement systems — Tripitaka ×2, Sitakapa ×3, Ruwachis ×3, paid 22 Nov 21:37 | 4.9 | reinforcement | ✔ | 2,400 |
-| 3 | Sell rare goods in LP 684-17 — 12 Eranin Pearl Whisky, paid 22 Nov 20:47 | 4.1 | LP 684-17 | ✔ | 3,600 |
-| 4 | Scan ships and wakes in LHS 378 — paid 22 Nov 18:15 | 4.2 | LHS 378 | ✔ | 2,000 |
-| 5 | Hack holoscreens in the ports of LHS 378 — paid 22 Nov 18:33 | 4.7 | LHS 378 | ✔ | 2,400 |
-| 6 | Hack holoscreens in undermining systems — Ao, paid 22 Nov 18:04 | 4.6 | Ao | ✔ | 4,800 |
-| 7 | Transport power goods (*Transport de marchandises énergétiques…*) — most likely the 10 sealed contracts, Medupe City → Kessel Platform, paid 20 Nov 13:32 | 4.10 | HIP 3254 | ✔ | 2,000 |
-| 8 | Recover cargo (*Récupérez des cargaisons dans des systèmes…*) — Power emission drops, handed in at Roentgen Orbital, paid 20 Nov 17:03 | 4.4 | HR 5632 | ✔ | 2,800 |
-| 9 | Sell rare goods (*Vendez des marchandises rares dans des syst…*) — Karsuki Locusts ×9 → Tsiolkovsky Ring, paid 20 Nov 13:51 | 4.1 | Fire Fade | ✔ | 2,000 |
-| 10 | Kill rival Power members (*Tuer des membres d'une puissance rivale…*) — 8 kills over two days, paid 21 Nov 11:54 | 4.13 | HR 5632 | ✔ | 3,200 |
+| 1 | Scan ships and wakes (*Analysez vaisseaux et sillages…*) — 12 scans at Karsuki Ti (+7 each), paid 28 Nov 14:42 | 4.2 | Karsuki Ti | ✔ | 2,000 |
+| 2 | Transport power goods (*Transport de marchandises énergétiques…*) — 8 sealed contracts, West Market (Karsuki Ti) → Chadbourne Station, paid 28 Nov 14:57 | 4.10 | Reddis | ✔ | 2,000 |
+| 3 | Sell rare goods (*Vendez des marchandises rares…*) — 10 Karsuki Locusts at Olahus Port, paid 28 Nov 15:02 | 4.1 | Reddis | ✔ | 2,000 |
+| 4 | Scan megaships (*Analysez des méga-vaisseaux dans des système…*) — Karsuki Ti, Reddis ×2, HIP 7869 (28 Nov), then Li Chi, HIP 6703, Qetesh, Ix Chowagit ×2 (+468 each), paid 29 Nov 22:46 | 4.9 | reinforcement | ✔ 9 / 9 | 2,400 |
+| 5 | Scan megaships in **acquisition** systems (*…dans des systèmes Acquisition*) — player megaships don't count. Found on the way: Tacahuti A 5 and A 9 (30 Nov), Eingasan B 5, Bulkabil A 2 and A 3 c, LTT 518 3, Ferenchia A 1, LTT 8758 1 d, Tawilo 8, HR 8268 3 (2 Dec), +900 each, paid 2 Dec 16:03 | 4.9 | acquisition | ✔ 10 / 10 | 4,400 |
+| 6 | Hack holoscreens in the ports of **reinforcement** systems — 8, done at **Moosey's Rest, Shui Wei Sector TY-R b4-6** (Exploited, Lavigny-Duval screens) instead of Qetesh, a relog after each hack (+100 each), paid 29 Nov 23:02 | 4.7 | Shui Wei Sector TY-R b4-6 | ✔ 8 / 8 | 2,400 |
+| 7 | Recover cargo in **reinforcement** systems — Power emission signals in HIP 7869 (Fortified); 9 wreckage, 4 cryo pods, 3 black boxes handed in at Malvern Dock, same system, paid 29 Nov 22:11 (the journal shows a second +2,800 that is taken back two lines later — a display duplicate) | 4.4 | HIP 7869 | ✔ | 2,800 |
+| 8 | Recover cargo in **undermining** systems — Power emission signals in **Jumuzgo** (and CD-65 76); 6 cryo pods, 8 wreckage, 2 black boxes handed in at **Abe Dock, Shapsugabus** (Aisling Fortified), paid 30 Nov 22:34. Containers sold in the rival system itself (Vess Hub, Jumuzgo) pay credits only | 4.4 | Jumuzgo | ✔ | 3,600 |
+| 9 | Transport power goods to **undermining** systems — 10 *Programmes d'Aisling* collected at Bessel Dock, **Munshin** (Stronghold, 29 Nov), delivered at **Artsutanov Station, Jumuzgo**, paid 30 Nov 21:45 | 4.3 | Jumuzgo | ✔ | 3,600 |
+| 10 | Kill rival Power members (*Tuer des membres d'une puissance rivale dans…*) — **Untup** (acquisition, unoccupied), Nemesis: nav beacon scan, then 11 rival ships in 15 min (172–302 merits each), paid 2 Dec 12:04 | 4.13 | Untup | ✔ 11 / 11 | 4,800 |
 
 ---
 
@@ -694,10 +690,16 @@ specific week — the week's progress lives in §1.*
   - **Cubeo paid 0 merits** for two scans (1 Oct 13:40 and 13:46). Every other system paid
     468: Karsuki Ti, Lambda-1 Tucanae, Osane, Ehlanda, Fire Fade (Strongholds), Primi and
     HIP 7142 (Fortified). Cause unconfirmed (Cubeo is Aisling's capital). Skip Cubeo.
+- **Acquisition variant (week of 26 Nov):** megaships in unoccupied **acquisition** systems pay
+  **900 per scan** (not 468) and +4,400 for 10. Found 30 Nov – 2 Dec: Tacahuti (A 5, A 9),
+  Eingasan B 5, Bulkabil (A 2, A 3 c), LTT 518 3, Ferenchia A 1, LTT 8758 1 d, Tawilo 8,
+  HR 8268 3 — all in the Dart.
 - **Combine it with faction missions:** Prismatic Imperium's "access the megaship uplink" missions
   (`Mission_HackMegaship`, 0.1–1.9M CR each) are the same scan — credits, Navy progress and
   merits at once (17 Oct).
-- **Stats:** 4 assignments · +2,400 merits each + **468 per scan** · last: 20–22 Nov, 11 scans
+- **Stats:** 6 assignments · +2,400 merits each + **468 per scan** (acquisition: +4,400, 900 per
+  scan) · week of 26 Nov: both done — reinforcement 9/9 (28–29 Nov), acquisition 10/10 (30 Nov –
+  2 Dec 16:03) · before: 20–22 Nov, 11 scans
   — HR 5632 ×3 (20 Nov), then **Tripitaka ×2, Sitakapa ×3, Ruwachis ×3 in 31 min** (22 Nov
   21:06–21:37, Marco Polo, route from `tools/waypoint_route.py` + an Inara paste), paid 21:37,
   Rank 56. ≈4 min per megaship when several share a system. 30 Oct, 8 paid scans

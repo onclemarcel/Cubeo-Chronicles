@@ -85,8 +85,10 @@ materials), Odyssey taxi with pre-landing clearance and extraction. *Fate:* kept
 
 ### The Brick — Type-9 Heavy (bulk trade, bridge ship)
 
-*Role:* trade CGs, PP trade. *Fate:* stored at the Medupe City museum in Phase 5, replaced by the
-Cornucopia. *Spec:* annex A5.
+*Role:* trade CGs, PP trade — **retired 2 Dec 2026**. *Fate:* **stored at the Medupe City museum
+for good** (Tonton Marcel), replaced by the Cornucopia the day she was bought, without the trade
+CG run once planned; never sold (rule 1). Modules still fitted. *Spec:* annex A5. Her card is kept
+as a record; nothing below is still to do.
 
 - [x] The Brick V2 — the trade-merit engine, optimised for mass, manoeuvrability and interdiction
       escapes. Completed plan archived in §4 ("The Brick V2"); target build in annex A5.
@@ -399,6 +401,47 @@ for, so two levers: stronger thrusters, less weight. Check each change in EDSY f
 - [ ] With the holoscreen kit fitted, only the 2E + 1E module reinforcements stand against
       shield-piercing hits — put the 4D and 3D back for CZ work.
 
+### Cornucopia — Imperial Cutter #1 (bulk trade) — bought 2 Dec 2026
+
+*Role:* bulk trade, trade CGs, colonisation, PP trade — replaces The Brick. *Key indicator:*
+profit/h. *Spec:* annex B6 (target build). Fit as flown: §2. Bought at Kenig City (ICZ EG-O b6-2),
+203,745,215 CR; outfitted and engineered the same evening (journal `Loadout` 18:35 and 21:41,
+`EngineerCraft` 18:41–22:25). Rebuy ≈23.3M CR.
+
+**Slot plan, confirmed from the journal (2 Dec 2026)** — replaces the "to confirm on first
+purchase" note of annex B6:
+- Core: power plant 8 · thrusters 8 · **FSD 7** (not 6 as the spec corrected) · life support 7 ·
+  distributor 7 · sensors 7 · fuel tank 6.
+- Optional: **2× size 8 · 3× size 6 · 2× size 5 · 4 · 3 · 1**, plus **2 military slots (size 5)**.
+- Utility: 8 tiny hardpoints; no medium/large weapon hardpoints kept (the two stock small pulse
+  lasers sold).
+- As fitted: cargo in 8, 8, 6, 5, 5, 4, 3 (**664 t**, last `Loadout` 21:41); fuel scoop 6A and
+  Prismatic 6A in the other two size-6 slots — **728 t** with a 6E rack in place of the scoop
+  (`Loadout` 18:35); supercruise assist in the size 1; 2× shield cell bank 5A in the military
+  slots. **1,678 t, 37.3 ly** unladen.
+
+**Against the B6 spec**
+- [x] 2× 8E cargo + cargo in the other free slots (664 t; the fuel scoop takes one size 6).
+- [x] Prismatic 6A, Reinforced G5 + Hi-Cap (Lei Cheung).
+- [x] Supercruise Assist; hardpoints empty.
+- [x] Distributor 7A Engine Focused — **G5 + Cluster Capacitors** (The Dweller).
+- [x] Utilities: 2× Heavy Duty G3 + Super Capacitors, 2× Resistance Augmented G1 + Super
+      Capacitors, 3× heat sink, 1× chaff.
+- [x] Sensors 7D Lightweight G5 (Farseer, then Lei Cheung).
+- [~] Thrusters 8A **Dirty Drive G3 + Drag Drives** (Farseer's cap). G5 needs another engineer
+      (Professor Palin; see The Brick's old "later plan" and `Engineers & Materials.md`).
+- [~] FSD **7A SCO, Increased Range G5** — a CG reward kept in storage since mid-October, put to use
+      here. **Mass Manager** (spec) forgotten at Deciat on 2 Dec: add it on the next Farseer visit.
+- [ ] Guardian FSD Booster 5H — needs a Guardian unlock (Tech Broker) and a size-5 slot, i.e.
+      32 t of cargo. Weigh the range against the tonnage before fitting.
+- [ ] Power plant: **7A Overcharged G1 for now** — G1 barely powers the two cell banks and four
+      boosters (Tonton Marcel), so the spec's 6A Low Emissions won't do yet. A higher Overcharged
+      grade (Marco Qwent or Hera Tani, `Engineers & Materials.md` — both still locked) could let
+      a smaller, lighter plant carry the load. Check the power budget in EDSY first.
+- [ ] Resistance Augmented boosters G1 → G3 or higher (Lei Cheung).
+- [ ] Export the Inara loadout and put the numbers into EDSY (§5 rule after every purchase).
+- [ ] First trade CG: measure profit/h against The Brick's benchmark (§5.4, Phase 1).
+
 ---
 
 ## 2. FUTURE SHIPS
@@ -409,7 +452,7 @@ for, so two levers: stronger thrusters, less weight. Check each change in EDSY f
 
 ### Spectre — Courier #2 (stealth, Phase 4) — annex B3
 
-### Cornucopia — Cutter #1 (bulk trade, Phase 5) — annex B6
+### Cornucopia — moved to §1 (bought 2 Dec 2026; target build still annex B6)
 
 ### Hephaestus — Cutter #2 (mining, Phase 5) — annex B7
 
@@ -675,7 +718,7 @@ for, so two levers: stronger thrusters, less weight. Check each change in EDSY f
     "Boosters to G5 with Didi Vatermann later (beyond the 90 % plan)",
     "Option: FSD 6A SCO if the targeted CGs have stations far from the star (notable time save)"
   ],
-  "end_of_life": "Stored at the Medupe City museum after a full trade CG run with the Cornucopia (Phase 5)."
+  "end_of_life": "Stored at the Medupe City museum — done 2 Dec 2026, the day the Cornucopia was bought (no trade CG run first)."
 }
 ```
 
@@ -910,10 +953,10 @@ for, so two levers: stronger thrusters, less weight. Check each change in EDSY f
   "role": "Bulk trade, trade CGs, colonisation, PP trade",
   "replaces": "The Brick (Type-9) — retired after a full trade CG run with the Cornucopia",
   "kpi": "Profit/h",
-  "slot_layout": "To confirm from the Inara export on first purchase",
+  "slot_layout": "Confirmed from the journal, 2 Dec 2026 (card in §1): core PP 8, thrusters 8, FSD 7, LS 7, PD 7, sensors 7, fuel 6; optional 2x8, 3x6, 2x5, 4, 3, 1 + 2 military (5)",
   "corrections_vs_initial": [
-    "Class-6 FSD (6A SCO), not 7A",
-    "Number of size-5 slots to verify (the initial build counted three)"
+    "FSD: the journal shows a class-7 FSD slot (7A SCO fitted 2 Dec 2026) — the 'class-6, not 7A' correction was wrong",
+    "Size-5 slots: two optional plus two military (2 Dec 2026)"
   ],
   "key_modules": [
     "2x 8E Cargo (256 t) + cargo in every remaining available slot",

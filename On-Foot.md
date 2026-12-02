@@ -185,11 +185,16 @@ is worth more than cheaper tools).*
       materials reward (19/5).** **Weapon Inventory done 18 Nov: 15 from a sabotage mission
       (16/5).** ✔ **Unblocked** — on the way to Domino Green (Orishis, The Jackrabbit) the same
       evening to apply Extra Backpack Capacity.
-- [ ] **Stage B — G3 and G4, slots 2–3 (now).** ✔ Kit Fowler unlocked 22 Nov (8 Opinion Polls
+- [x] **Stage B — G3 and G4, slots 2–3 — ✔ done 2 Dec 2026:** **Quieter Footsteps applied** at
+      Yarden Bond (Salamander Bank, Bayan, on foot 16:27–16:29; `ShipLocker`: −5 Patrol Routes,
+      −5 Tactical Plans, −3 Settlement Assault Plans, −8 Viscoelastic Polymer, −3 Micro
+      Hydraulics). The suit now carries 3 mods of 4 (its "ATTAQUE" loadout uses the same suit).
+      History: ✔ Kit Fowler unlocked 22 Nov (8 Opinion Polls
       from an assassination mission). ✔ **Yarden Bond unlocked 23 Nov** (Smear Campaign Plans
       from Tutunnyk's Resort, sold to an anarchy bartender) and **✔ Improved Jump Assist
-      applied** (slot 2, 23 Nov 22:27). **Left: Quieter Footsteps (slot 3) — 2 Patrol Routes
-      short** (3 of 5): CMD/SEC data ports of military-type layouts, or a mission reward.
+      applied** (slot 2, 23 Nov 22:27). Then Quieter Footsteps (slot 3) — Patrol Routes
+      17/5 from 25 Nov (14 from a salvage mission reward, Nexus Heavy Industries; none from
+      the military data ports tried): **ready to apply at Yarden Bond** (Bayan, Salamander Bank).
       - [x] **Raised to G3, then G4 — ✔ 20 Nov 2026 13:08** at Medupe City (journal
             `UpgradeSuit`: 2,250,000 + 4,500,000 CR, plus micro-resources). Slots 2–3 are open;
             the mods still wait for Kit Fowler and Yarden Bond. The "Have" counts in the status
@@ -197,7 +202,7 @@ is worth more than cheaper tools).*
       A bought suit starts with no mods, so raising the modded one is better. Once the Domino
       Green → Kit Fowler → Yarden Bond chain is done (`Engineers & Materials.md` §3), apply
       **Improved Jump Assist** and **Quieter Footsteps** at Yarden Bond, in one visit.
-- [ ] **Stage C — G5, slot 4.** Raise the suit to G5. Once the Jude Navarro → Terra Velasquez →
+- [ ] **Stage C — G5, slot 4 (next).** Raise the suit to G5. Once the Jude Navarro → Terra Velasquez →
       Oden Geiger chain is done (`Engineers & Materials.md` §3), apply **Improved Battery
       Capacity**, or Night Vision (see above).
 - [ ] **Stage D — later, only if armed PP assignments appear:** a suppressed sidearm. Stealth
@@ -225,18 +230,18 @@ then drop a little.
 | Still missing | Need | Have | Short | Found so far (`../elite-loot/loot_stats.py --item …`) |
 |---|---|---|---|---|
 | Suit Schematic (`suitschematic`) | 12 | 5 | **7** | lockers: industrial, agricultural (Fry Agricultural Hub), extraction |
-| Manufacturing Instructions (`manufacturinginstructions`) | 12 | 5 | **7** | data ports: agricultural, industrial; once extraction |
+| Manufacturing Instructions (`manufacturinginstructions`) | 12 | **1** (28 Nov — the G3/G4 raises used them) | **for G5: check Inara** | data ports: agricultural, industrial; once extraction |
 | Weapon Inventory (`weaponinventory`) | 5 | 1 | **4** | Dias's Territory data port, 16 Nov — only find |
 | Digital Designs (`digitaldesigns`) | 5 | 1 | **4** | Dias's Territory data port, 16 Nov — only find |
 | Tactical Plans (`tacticalplans`) | 5 | 0 | **5** | never found — not in 11 military visits either |
 | Reactor Output Review (`reactoroutputreview`) | 5 | 2 | **3** | extraction data ports (2 of 9 visits) |
 | Maintenance Logs (`maintenancelogs`) | 8 | 4 | **4** | extraction, industrial data ports |
 | Topographical Surveys (`topographicalsurveys`) | 5 | 3 | **2** | agricultural, extraction |
-| Patrol Routes (`patrolroutes`) | 5 | 3 | **2** | **all 3 from mission rewards** (journal, 25 Nov): 1 from an on-foot delivery for Atlantis Jet Creative & Co (Dec 2022), 2 from a salvage mission for Freedom Party of Fer Doira (Apr 2023); none from 23 data-port visits since 1 Nov — rare in ports, look on mission boards. **The last gate for Quieter Footsteps (23 Nov)** — CMD/SEC ports of Military 1/4, Extraction 1/2, Industrial 5, High Tech 1 (OMG); systems: `tools/settlement_finder.py` |
+| Patrol Routes (`patrolroutes`) | 5 | 12 (17 − 5 for Quieter Footsteps, 2 Dec) | ✔ used | **25 Nov: +14 from a salvage mission reward (Nexus Heavy Industries)**; the first 3 also from mission rewards (journal, 25 Nov): 1 from an on-foot delivery for Atlantis Jet Creative & Co (Dec 2022), 2 from a salvage mission for Freedom Party of Fer Doira (Apr 2023); none from 23 data-port visits since 1 Nov — rare in ports, look on mission boards. **The last gate for Quieter Footsteps (23 Nov)** — CMD/SEC ports of Military 1/4, Extraction 1/2, Industrial 5, High Tech 1 (OMG); systems: `tools/settlement_finder.py` |
 | Carbon Fibre Plating (`carbonfibreplating`) | 28 | 21 | **7** | component — lockers and crates |
 
 **Covered — keep, don't sell to a bartender until the mods are applied:** Health Monitor 15/12,
-Chemical Inventory 15/5, G-Meds 14/5, **Settlement Assault Plans 3/3 (exactly enough)**,
+Chemical Inventory 15/5, G-Meds 14/5, **Settlement Assault Plans 3/3 (used for Quieter Footsteps, 2 Dec)**,
 Graphene 35/28, Epoxy Adhesive 28/5, Memory Chip 40/3, Ion Battery 32/3, Micro Supercapacitor
 20/5, Electrical Wiring 20/5, Micro Thrusters 26/3, Motor 20/5, Micro Hydraulics 17/3,
 Viscoelastic Polymer 32/8. Surplus above those lines can still be bartered for the missing

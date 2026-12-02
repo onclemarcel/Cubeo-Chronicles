@@ -1,5 +1,5 @@
 # OPERATIONAL GUIDE — CMDR ONCLEMARCEL
-## Campaign memory — status as of 19 November 2026 (3312), journal read through 19 Nov 20:56 UTC
+## Campaign memory — status as of 2 December 2026 (3312), journal read through 2 Dec 22:38 UTC
 
 > Technical document. No narrative here — the story lives in `Logbook.md`.
 > Restructured 23 September 2026 per Tonton Marcel's review (`Reviews.md`): fleet table
@@ -24,15 +24,15 @@
 | CMDR | Onclemarcel |
 | Inara role | Freelancer / Scientist |
 | Squadron | EliteCommanders |
-| Trade rank | **Elite III** (rank 11, 19 Oct 2026) — **63 %** toward Elite IV (22 Nov 22:44). Elite II on 9 Oct, Elite on 16 Sept |
-| Combat rank | **Expert** (since 14 Oct 2026, 23:17 UTC) — **83 %** toward Master (22 Nov 22:44) |
+| Trade rank | **Elite III** (rank 11, 19 Oct 2026) — **63 %** toward Elite IV (2 Dec 21:40). Elite II on 9 Oct, Elite on 16 Sept |
+| Combat rank | **Expert** (since 14 Oct 2026, 23:17 UTC) — **88 %** toward Master (2 Dec 21:40) |
 | Explorer rank | **Ranger** |
-| Exobiologist rank | **Directionless** |
+| Exobiologist rank | **Directionless** — 20 % toward the next rank (2 Dec 21:40) |
 | Mercenary rank | **Mostly Defenceless** (since 29 Sept 2026) |
-| Imperial Navy rank | **Marquis** (9 Nov 2026) — **92 %** toward **Duke** (22 Nov 22:44; 66 % on 19 Nov — the donation runs of 20–22 Nov) |
-| Power | Aisling Duval — pledged, **Rank 56 / 428,222 merits** (22 Nov 2026, 21:37 UTC) — rank 51 on 18 Nov, 52 on 20 Nov, 53 on 21 Nov, 54–56 on 22 Nov |
+| Imperial Navy rank | **Duke** (24 Nov 2026, 22:29 UTC — Prismatic Imperium courier mission, §4) — **21 %** toward Prince (2 Dec 21:40; 7 % on 28 Nov — ≈28M of donations 28 Nov–2 Dec, §4). Marquis on 9 Nov |
+| Power | Aisling Duval — pledged, **Rank 63 / 481,440 merits** (2 Dec 2026, 16:03 UTC) — rank 51 on 18 Nov, 52 on 20 Nov, 53 on 21 Nov, 54–56 on 22 Nov, 57 on 28 Nov, 58–59 on 29 Nov, 60 on 30 Nov, 61–63 on 2 Dec |
 | Home port | Cubeo — Medupe City |
-| Treasury | **≈5,409,000,000 CR** (22 Nov 2026, 22:44 UTC `LoadGame`; ≈63M spent since 19 Nov — donations, transfers, suit grades). 19 Nov: 5,471.9M, +268M since 18 Nov, most likely the CG 866 reward. CG rewards: 859 (170M), 860 (220M), 861 (200M), 862 (310M), 863 (140M), 864 (250M), 865 (220M) — `Community Goals.md` |
+| Treasury | **≈4,925,200,000 CR** (2 Dec 2026, 21:40 UTC `LoadGame` 4,925.4M, then a 0.18M ship transfer; ≈472M less than 28 Nov — the Cornucopia, ≈441M hull and outfitting, §4; ≈28M of donations; ≈5.7M of ship transfers). 28 Nov: ≈5,396,900,000 CR (14:39 UTC `LoadGame`; ≈12M less than 22 Nov — ≈21M of donations 24–28 Nov, the Artemis G2 raise, mission pay back in). 22 Nov: ≈5,409,000,000 CR (22:44 UTC `LoadGame`; ≈63M spent since 19 Nov — donations, transfers, suit grades). 19 Nov: 5,471.9M, +268M since 18 Nov, most likely the CG 866 reward. CG rewards: 859 (170M), 860 (220M), 861 (200M), 862 (310M), 863 (140M), 864 (250M), 865 (220M) — `Community Goals.md` |
 | Game mode | Solo |
 | Expansions | Horizons + Odyssey |
 | Absence | ~4 years (last memory: Thargoid war, Colonia CG) |
@@ -52,10 +52,11 @@ nothing more is added.
 | **Astroforge** (mining Clipper, `CL-002`, ShipID 10) | Imperial Clipper | *Journal `Loadout` 1 Oct 09:00 + `EngineerCraft` 09:13–09:49 (Farseer, Deciat).* Cargo rack 7E (128 t) · 2× Collector Limpet Controller 3A · Prospector Limpet Controller 1A · Refinery 4A · Fuel Scoop 4A · Shield Cell Bank 2A · 2× Mining Laser 2D (Fixed) · 1× Beam Laser (Large, Gimballed) · 1× Multi-Cannon (Large, Gimballed) · **4× Shield Booster 0A, Heavy Duty G1 + Super Capacitors** · **Shield 6A, Reinforced G5** · **Thrusters 6A, Dirty Drive G3 + Drag Drives** · **Power Plant 6A, Overcharged G1 + Monstered** · **Distributor 6A, High Capacity G5** · **FSD 5A SCO, Increased Range G5 + Mass Manager** (32.8 ly before Mass Manager) · DSS Expanded G3 · Sensors 5D · Life Support 5D · Fuel Tank 4C · Armour grade 1. No chaff/ECM any more. Merits/h of the PP mining loop still to measure (Checkpoint 1). |
 | **Pacifier** (combat Clipper, `MA-10E`, ShipID 2) | Imperial Clipper | *Pacifier V2 refit, 6 Oct 2026; weapons changed 7 Oct (journal `Loadout` 06:57).* **Multi-Cannon (Large, Gimballed)** (stock, bought 7 Oct; replaces one beam, stored) · Beam Laser (Large, Gimballed), **Overcharged G3 + Flow Control** (The Dweller) · **2× Multi-Cannon (Medium, Gimballed)** (stock, 7 Oct; the turrets were sold) · **2× Shield Booster 0A, Heavy Duty G3 + Super Capacitors** (Lei Cheung) · **2× Heat Sink Launcher** (no chaff left since 7 Oct) · **Shield 7A, Reinforced G5 + Hi-Cap** (Lei Cheung, bought 6 Oct, 50.0M CR) · **Shield Cell Bank 6A** (bought 6 Oct, replaces the old 6A shield) · 2× Hull Reinforcement 4D · Module Reinforcement 3D + 1D · Fuel Scoop 3A · 2× Cargo Rack 2E (8 t) · **Distributor 6A, High Capacity G5 + Super Conduits** (The Dweller) · **Thrusters 6A, Dirty Drive G3 + Drag Drives** · **Power Plant 6A, Overcharged G1 + Thermal Spread** · **FSD 5A, Faster Boot G5 + Mass Manager** (Farseer) · Sensors 5D · Life Support 5D · Fuel Tank 4C · Armour grade 3 (Military Grade). Removed 6 Oct and stored: 7E cargo rack, FSD interdictor, planetary hangar, multi-drone controller. ~784.6 t, ~17.9 ly, Rebuy ≈7.1M CR. First combat test: CG 860, Redonesses (§4, 6 Oct). |
 | **Dart** (Imperial Courier, ShipID 12, CO-01) | Imperial Courier | Bought 21 Sept 2026 (`ShipyardBuy`, 2,479,358 CR). *Dart V2 Tier 1 done 5 Oct 2026 (journal `Loadout` 6 Oct 06:50).* 2× Pulse Laser (Medium, Gimballed), **Lightweight G4 + Stripped Down** · Dumbfire Missile Rack (Medium) · Heat Sink Launcher (replaces the point defence) · Chaff · **2× Shield Booster 0D, Resistance Augmented G3 + Super Capacitors** · **Shield 3D, Reinforced G5 + Hi-Cap** · **FSD 3A SCO, Increased Range G5 + Deep Charge** · **Distributor 3D, Engine Focused G5 + Super Conduits** · **Thrusters 3D, Dirty Drive G3 + Drag Drives** · **Power Plant 4D, Overcharged G1 + Stripped Down** · **Sensors 2D, Lightweight G5** (60 % roll) · Life Support 1D · Fuel Tank 2C · Fuel Scoop 3A · Planetary hangar 2G · Collector Limpet Controller 1D · DSS Expanded G3 · 10 t cargo racks · Armour grade 1. **68.76 t, 38.8 ly unladen**, Rebuy ≈231k CR. Engineered A-rated modules stored, not sold. Note: every `Loadout` since 1 Oct reports the thrusters as switched off (`On: false`), yet the Dart has flown ~150 jumps since — most likely a journal/Inara reporting quirk, not a real fault. |
-| **The Brick** (Type-9, `ON-16T`, ShipID 11) | Type-9 Heavy | 758 t cargo · 26.49 ly · FSD 6B, Increased Range g5 + Deep Charge · Power Plant 6A · Thrusters 6A · Distributor 6A · Shield 5A · Sensors 4E · 3 medium + 2 small gimballed weapons · Armour grade 1. **Back at Medupe City since 29 Oct** (CG 864 at Homer Platform, AD Leonis, 24–29 Oct) — bridge ship for bulk trade until the Cornucopia (Phase 5, §5). **V2 refit done 30 Sept** (`Shipyard.md`, annex A5): the loadout above is the *original* one. The V2 fit (no weapons, 7A Dirty Drive thrusters, 6A SCO FSD G5, 35.2 ly) is in the Shipyard card. **Since 9 Oct:** back to **758 t** (6E cargo rack in place of the 2 Oct fuel scoop) and a 6C fuel tank (§4). |
+| **The Brick** (Type-9, `ON-16T`, ShipID 11) | Type-9 Heavy | **Retired 2 Dec 2026 — stored at the Medupe City museum, replaced by the Cornucopia** (Tonton Marcel; never sold, rule 1). Last fit: 758 t cargo · 26.49 ly · FSD 6B, Increased Range g5 + Deep Charge · Power Plant 6A · Thrusters 6A · Distributor 6A · Shield 5A · Sensors 4E · 3 medium + 2 small gimballed weapons · Armour grade 1. **At Medupe City since 29 Oct** (CG 864 at Homer Platform, AD Leonis, 24–29 Oct, her last CG). **V2 refit done 30 Sept** (`Shipyard.md`, annex A5): the loadout above is the *original* one. The V2 fit (no weapons, 7A Dirty Drive thrusters, 6A SCO FSD G5, 35.2 ly) is in the Shipyard card. **Since 9 Oct:** back to **758 t** (6E cargo rack in place of the 2 Oct fuel scoop) and a 6C fuel tank (§4). |
 | **Hyperion** (Asp Explorer, `MA-07A`, ShipID 4) | Asp Explorer | **Retiring** (decided 7 Oct): the Marco Polo flies the Guardian expedition. **DSS removed and moved to the Marco Polo, 8 Oct.** Last `Loadout` (8 Oct): **53.6 ly**. FSD 5A Increased Range G5 + Deep Charge · Thrusters Dirty Drive G3 + Overloaded · Power Plant 5A Armoured G1 · Fuel Scoop 6A · Planetary hangar 2D · Shield 5D · 20 t cargo · Collector Limpet Controller 3A · Life Support 4D · Distributor 4D · Sensors 5D · 4× Heat Sink Launcher; rescue-run weapons possibly still fitted (2× pulse laser, dumbfire racks — check before storing). Next: strip and store at the Medupe City museum (`Shipyard.md`). |
 | **Marco Polo** (Corsair, `MA-08C`, ShipID 16) | Corsair | **Bought 8 Oct 2026** at Crevenna's Folly (Col 285 Sector AC-H b12-1), 77,322,128 CR; engineered the same morning (journal `Loadout` 10:00). Named **"MARCO POLO"** in game on 8 Oct 10:15 (`SetUserShipName`). **Power Plant 4D, Overcharged G1 + Stripped Down** (Farseer) · **Thrusters 5D, Dirty Drive G3 + Drag Drives** (Farseer) · **FSD 5A SCO, Increased Range G5 + Mass Manager** (Farseer) · **Distributor 5D, High Capacity G5 + Stripped Down** (The Dweller) · **Sensors 6D, Lightweight G5** (Lei Cheung) · **Shield 5D, Reinforced G5 + Stripped Down** (Lei Cheung) · Life Support 4D · Fuel Tank 4C (16 t) · Fuel Scoop 6A · **2× AFMU 6A** · Hull Reinforcement 4D · Planetary hangar 2D · **DSS Expanded G5 (the Hyperion's, moved 8 Oct)** · Heat Sink Launcher · 72 t cargo racks (2× 5E + 3E) · Lightweight Alloy armour. **63.4 ly**, 339.5 t, Rebuy ≈7.0M CR. ⚠ Power: the second AFMU can't be powered with the G1 power plant (Shipyard card). **19 Oct `Loadout`:** 208 t of cargo racks, 6A fuel scoop, multi-drone controller, planetary hangar, DSS Expanded G5, FSD Increased Range G5 — **341.5 t, 66.5 ly**. |
 | **Nemesis** (Corsair, ShipID 18) | Corsair | **Bought 15 Oct 2026** at Kenig City (ICZ EG-O b6-2), 74,961,584 CR hull; outfitted and engineered the same night (journal `Loadout` 15 Oct 03:09). *Refitted 19 Oct (journal `Loadout` 11:54 + `EngineerCraft` 12:01–12:32); Prismatic and limpets 13 Nov (journal `Loadout` 14 Nov 14:12).* **Multi-Cannon (Large, Gimballed), Overcharged G5 + Auto Loader** (McQuinn) · **2× Pulse Laser (Large, Gimballed), Overcharged G4 + Oversized** (The Dweller) · **3× Multi-Cannon (Medium, Gimballed), Overcharged G5** — 2× Corrosive Shell + 1× Incendiary (McQuinn, experimentals 19 Oct) · **3× Shield Booster 0A, Heavy Duty G3 + Super Capacitors** (Lei Cheung) · Heat Sink Launcher · **Prismatic Shield 6A, Reinforced G5 + Hi-Cap** (bought 13 Nov at Hencke Orbital, 23,662,565 CR; the old 6A Reinforced G5 + Hi-Cap shield is stored there) · **Shield Cell Bank 6A** (back in its slot 24 Oct, in place of the 19 Oct fuel scoop) · **3× Hull Reinforcement 5D** · **Module Reinforcement 5E + 4E** · **Cargo Racks 3E + 2E (12 t) + Collection Limpet Controller 1B** (refit 20 Nov at Roentgen Orbital, HR 5632, for PP rescue drops and convoys — journal `Loadout` 17:06; the Recon Limpet Controller 3E of 13 Nov is stored at Medupe City; **868.8 t, 17.8 ly**) · **Distributor 7A, High Capacity G5 + Cluster Capacitors** (The Dweller) · **Thrusters 7A, Dirty Drive G3 + Drag Drives** (Farseer) · **Power Plant 7A, Overcharged G1 + Monstered** (Farseer) · **FSD 5A SCO, Faster Boot G5 + Double Braced** (Martuuk, 19 Oct; the Increased Range FSD is back on the Marco Polo) · **Sensors 6A, Lightweight G3** · Life Support 4A · Fuel Tank 5C · Mirrored Surface Composite armour. **776.8 t, 17.3 ly** before the Faster Boot pass (11:54 `Loadout`). 842.8 t on 15 Oct → 810.8 t on 16 Oct → 776.8 t. |
+| **Cornucopia** (Imperial Cutter, `CU-001`, ShipID 20) | Imperial Cutter | **Bought 2 Dec 2026** at Kenig City (ICZ EG-O b6-2), 203,745,215 CR (`ShipyardBuy` 18:17); outfitted there 18:17–18:50, engineered the same evening at Farseer (Deciat), The Dweller (Wyrd) and Lei Cheung (Laksak, twice). Named **"CORNUCOPIA" CUTTER** at 19:11 (`SetUserShipName`). Home at Medupe City 22:36. **Thrusters 8A, Dirty Drive G3 + Drag Drives** (Farseer; 158.5M CR module) · **FSD 7A SCO, Increased Range G5** (a CG reward, in storage since mid-October; no experimental — **Mass Manager forgotten at Deciat**, next Farseer visit) · **Power Plant 7A, Overcharged G1** (Farseer; downsized from 8 — G1 barely covers the cell banks and boosters, so 7A for now; a higher Overcharged grade could allow a smaller, lighter plant) · **Distributor 7A, Engine Focused G5 + Cluster Capacitors** (The Dweller) · **Sensors 7D, Lightweight G5** (Farseer G1–3, Lei Cheung G4–5) · Life Support 7D · Fuel Tank 6C (64 t) · **Prismatic Shield 6A, Reinforced G5 + Hi-Cap** (Lei Cheung; 23.7M CR, in the size-6 slot) · **2× Shield Cell Bank 5A** (military slots) · **2× Shield Booster 0A, Heavy Duty G3 + Super Capacitors** (Farseer G1, Lei Cheung G2–3) · **2× Shield Booster 0A, Resistance Augmented G1 + Super Capacitors** (from storage) · 3× Heat Sink Launcher · Chaff · Cargo 2× 8E + 6E + 2× 5E + 4E + 3E = **664 t** in the last `Loadout` (21:41, fuel scoop in a size-6 slot); **728 t** with a 6E rack in place of the scoop (`Loadout` 18:35) · Fuel Scoop 6A · Supercruise Assist · Advanced Docking Computer · no weapons · Armour grade 1. **1,678.2 t, 37.3 ly** (`Loadout` 21:41, before the last sensor and booster grades), Rebuy ≈23.3M CR. Slot plan and gaps against the spec: `Shipyard.md`. |
 
 **In storage:** Modified Mining Laser 1A, pre-engineered grade 5, at LHS 3872 [Curbeam Hub] —
 Class 1 hardpoint (incompatible with any Clipper); to retrieve when a compatible hull is fitting
@@ -1487,6 +1488,133 @@ resort full of tourists and secrets, its data ports emptied three times over; a 
 a whole system to her; an abandoned settlement, dark and silent; a bartender at her own port who
 won't touch what an anarchy bar buys without a question.
 
+### 24–25 November — Duke; the Layouts Read from the Cockpit; Two Salvage Missions Pay in Gold (journal-verified)
+
+Source: journal files of 24 Nov (21:19–22:29 UTC) and 25 Nov (11:56–22:33 UTC), Tonton Marcel's
+reports. Marco Polo, unarmed Maverick G4.
+
+- **Duke — 24 Nov 2026, 22:29 UTC.** The Navy bar stood at 92 % (22 Nov); twelve donations that
+  evening (Nexus Heavy Industries ×6 at Okoro Genetics Institution, Changwuti; Eternal Requiem
+  ×2 at Kemurdzhian Terminal, HIP 1914; HIP 6161 Empire League ×2 at Kessel Platform, HIP 3254;
+  Cubeo Purple Deeds ×2 at Medupe City) filled it, and the promotion mission came from
+  **Prismatic Imperium** at Kessel Platform: a courier run for the Imperial fleet intelligence
+  service to Medupe City (`Mission_Courier_RankEmp`, 194,485 CR, 7 min). **The Imperial Cutter
+  is unlocked** (§5). Bar 7 % toward Prince on 28 Nov.
+- **Layouts read from the cockpit** (`On-Foot.md` §5.0): HIP 1914, Changwuti and HIP 5700 —
+  settlement size markers against the Spansh pads, flyovers of Takahashi Genetics Laboratory
+  (High Tech 4) and Dhaenens / Peng (Military 4: one building, guards packed). The pad → layout
+  table is now in `tools/data/odyssey_layouts.json`.
+- **Patrol Routes hunt, Mu Gong** (Military 1 sites): Cartier Arms Hub and Hoffmann's Armament
+  data ports, none. **Then a salvage mission paid in gold: 14 Patrol Routes** (Nexus Heavy
+  Industries, Medupe City; a deep mantle sample from a wreck in Lambda-2 Tucanae, 19,826 CR,
+  21:07) — 17 in stock, **Quieter Footsteps ready at Yarden Bond**. A second salvage (The Soteria
+  Accord, Nomura Orbital, Mu Gong — surveillance equipment) paid **8 Smear Campaign Plans**, and a
+  data-port download for Mu Gong Advanced Industries (visitor register, Esposito Hydroponics
+  Complex, HIP 117035) **13 Weapon Schematics**.
+- **Artemis suit raised to G2** (Medupe City, 18:00, 600,000 CR). Donations: Cubeo Purple Deeds ×2,
+  Nexus Heavy Industries ×2, and four against the **outbreak** of Mu Gong Patron's Principles
+  (HIP 117035, 22:29).
+- **Still short for the Maverick:** Manufacturing Instructions — 1 left after the G3/G4 raises.
+  Best bet by layout and loot history: Industrial 5 (pads M1, "+"), five at HIP 5700
+  (`tools/material_finder.py "Guides industriels"`).
+
+**Raw material for future `Logbook.md` days:** *Duchesse* — the Empire's highest door but one,
+opened by a courier errand of seven minutes; a coronet earned between two donation boards. A
+night spent reading little marks beside settlement names, from a cockpit, without landing. And
+what three military bases would not give, a salvage contract for a dusty rock sample paid in a
+fistful of patrol routes.
+
+### 28 November — A New Week: Holoscreens, Sealed Contracts, Locusts and Uplinks; Rank 57 (journal-verified)
+
+Source: journal file of 28 Nov (14:28–15:15 UTC) and Tonton Marcel's report. **Dart** (Imperial
+Courier). Week of the 26 Nov tick: ten assignments, all doable in a ship (`Powerplay Missions.md`
+§1).
+
+- **Karsuki Ti, West Market** (Stronghold): 8 Aisling sealed contracts collected, twelve ship
+  and wake scans (+7 merits each) → **ship-scan assignment paid, +2,000** (14:42) and
+  **Rank 57**; a megaship uplink scan (Demeter-class Cropper, +468).
+- **Reddis** (Stronghold): two more Cropper uplinks (+468 each); the 8 contracts delivered at
+  Chadbourne Station → **+2,000** (14:57); two donations to Reddis Major Limited; 10 Karsuki
+  Locusts sold at Olahus Port → **rare-goods assignment paid, +2,000** (15:02).
+- **HIP 7869** (Fortified): a tanker uplink (+468); two **Power emission** signals emptied with
+  collector limpets — 4 wreckage components, 1 black box, 3 occupied cryo pods, 2 damaged escape
+  pods, not yet handed in (15:15).
+- Merits 429,230 → **437,319** (15:06). Still open (Powerplay screen, 29 Nov): megaships 4/9 in
+  reinforcement and 0/10 in acquisition systems, holoscreens 0/8, cargo recovery 0/12
+  (reinforcement) and 0/10 (undermining), 10 Aisling Programmes to an undermining system,
+  11 rival kills.
+
+**Raw material for future `Logbook.md` days:** the Duchess back at work as a courier pilot —
+locusts in the hold, sealed contracts, the screens of a port turned to Aisling's face one by one,
+and two wrecks giving up their sleepers.
+
+### 29–30 November — Wrecks, Screens and Programmes: Five Assignments in Two Evenings (journal-verified)
+
+Source: journal files of 29 Nov (21:56–23:08 UTC) and 30 Nov (21:40–23:01 UTC). **Dart**.
+
+- **HIP 7869** (Fortified): two more Power emission signals; the 20 t hold was full, so 4 damaged
+  escape pods and 2 cryo pods went overboard. Handed in at **Malvern Dock** (same system):
+  9 wreckage components, 4 occupied cryo pods, 3 black boxes, ≈642,000 CR →
+  **cargo recovery (reinforcement) paid, +2,800**, **Rank 58** (22:11).
+- **Megaship uplinks** at Li Chi, HIP 6703, Qetesh and Ix Chowagit (×2) → 9 of 9,
+  **+2,400** (22:46). Two donations each at Regiomontanus City (HIP 6703) and Baynes Terminal
+  (Qetesh).
+- **Holoscreens at Moosey's Rest, Shui Wei Sector TY-R b4-6** (Exploited; screens Lavigny-Duval →
+  Aisling): eight in ten minutes, a relog after each one (journal `LoadGame` between hacks) →
+  **+2,400**, **Rank 59** (22:56).
+- **Munshin, Bessel Dock** (Stronghold): eight donations to Munshin Allied PLC, then
+  10 *Programmes d'Aisling* collected (23:08).
+- **30 Nov — Jumuzgo** (the rival's system): the programmes delivered at Artsutanov Station →
+  **+3,600** (21:45); ten donations there (9.75M CR, Jumuzgo factions and Lavigny's Legion).
+  Six Power emission signals emptied around Jumuzgo, part of the haul sold at Vess Hub for
+  credits only (≈405,000 CR, no merits in a rival system), one more signal in CD-65 76; the rest
+  handed in at **Abe Dock, Shapsugabus** (Aisling, Fortified): 6 cryo pods, 8 wreckage,
+  2 black boxes, ≈703,000 CR → **cargo recovery (undermining), +3,600**, **Rank 60** (22:34).
+- **The first acquisition megaships found:** Tacahuti A 5 and A 9 (+900 each, 22:45–22:48),
+  then on to Eingasan (Wachmann Vision, 23:01).
+
+**Raw material for future `Logbook.md` days:** a courier with no room left, choosing which
+sleepers to leave in the dark so the others can come home; eight screens in a rival's port
+turned one by one to the Princess's face; programmes handed over in the rival's own station.
+
+### 2 December — Ten of Ten, Rank 63; Quieter Footsteps; the Cornucopia Bought, The Brick Retired (journal-verified)
+
+Source: journal files of 2 Dec (10:31–12:11, 15:41–16:29, 18:06–19:11, 21:40–22:38 UTC) and
+Tonton Marcel's report.
+
+- **Acquisition megaships, Dart:** Eingasan B 5 (**Rank 61**, 10:41), Bulkabil A 2 and A 3 c,
+  LTT 518 3 → 6 of 10 by 11:04. Two donations to Panacea of the Princess (Bohr Horizons).
+- **Rival kills, Nemesis:** transferred to Janjetov Port, LTT 518 (2.19M CR), swapped at 11:32.
+  **Untup** (acquisition): nav beacon scan, then **11 rival Power ships** in 15 minutes
+  (11:49–12:04, 172–302 merits each) → **+4,800**, **Rank 62**. No hull damage logged.
+- **Back to the Dart** at Mozhaysky Gateway, Djalibara: Ferenchia, LTT 8758, Tawilo and
+  HR 8268 → 10 of 10 → **+4,400** (16:03), **Rank 63**. **The week of the 26 Nov tick closed
+  10 of 10** (`Powerplay Missions.md` §1): 429,230 → **481,440 merits** (+52,210, of which
+  30,000 assignment bonuses), Rank 56 → 63. Home at Medupe City 16:15; the Nemesis transferred
+  back (3.31M CR).
+- **Time off — Quieter Footsteps at Yarden Bond** (Marco Polo, Salamander Bank, Bayan, on foot
+  16:27–16:29): `ShipLocker` −5 Patrol Routes, −5 Tactical Plans, −3 Settlement Assault Plans,
+  −8 Viscoelastic Polymer, −3 Micro Hydraulics. **Heist Maverick: 3 mods of 4** (`On-Foot.md`
+  §2.1); slot 4 waits for G5 and Oden Geiger.
+- **The Cornucopia — Imperial Cutter #1** (§2, `Shipyard.md`): bought at **Kenig City,
+  ICZ EG-O b6-2**, 203.7M CR (18:17), outfitted there (8A thrusters 158.5M, 7A power plant,
+  Prismatic 6A, 664–728 t of cargo racks, the 7A SCO FSD won in a CG and kept in storage, other
+  stored modules fetched from across the fleet), then
+  engineered: **Farseer** (Deciat, 19:05–19:09), named **"CORNUCOPIA"** at 19:11; **The
+  Dweller** (Wyrd, 21:52), **Lei Cheung** (Laksak, 22:05–22:08), four trades at the material
+  trader of Cassidy Orbital (Wulganda), then Lei Cheung again for the last booster grade (22:25).
+  A new Codex entry on the way (F-type supergiant, Rho Puppis).
+- **Home at Medupe City, 22:36:** the Cornucopia docked; the Marco Polo transferred back from
+  Kenig City; the Dart taken out of the hangar. All eight ships at Medupe City. **The Brick
+  stays there for good — retired to the museum** (Tonton Marcel), replaced by the Cornucopia.
+
+**Raw material for future `Logbook.md` days:** Aisling's week closed, the duty done; then a day
+of her own. A tailor at Salamander Bank who teaches her boots to walk softer. A Cutter bought
+like a house, the first Gutamaya hauler, given the name that had waited on paper since
+September. And the evening back home at Medupe City: a tea in the concourse, thinking of the
+old Type-9 — the Brick, ugly and faithful, that carried the CGs of her first autumn back — left
+in the hangar museum, never to fly again.
+
 ---
 
 ## 5. ROADMAP
@@ -1517,7 +1645,7 @@ satellite ticks the steps).
 
 | Gauge | Status | Target | Unlocks |
 |---|---|---|---|
-| Imperial Navy | **Marquis** (9 Nov) | Duke (1 promotion) | Imperial Cutter |
+| Imperial Navy | **Duke** (24 Nov) | ~~Duke~~ ✔ — Prince next | **Imperial Cutter — unlocked** |
 | Aisling rank | **Rank 51 / 386,198 merits** (18 Nov) — rank 34 reached 7 Nov | ~~Rank 34 (≈247,000 merits)~~ ✔ | Prismatic Shields |
 | Engineering | FSD G5 accessible | Combat and defence engineers at G5, Guardian tech | All target builds, §5.7 |
 | Combat piloting | Expert (14 Oct) | Comfortable in HazRES and conflict zones | Actually usable TTK |
@@ -1527,8 +1655,9 @@ satellite ticks the steps).
 
 - [ ] Validate every build in EDSY or Coriolis before any purchase. Export the Inara loadout
       after every hull purchase.
-- [ ] Bridge ships (The Brick, Hyperion): store at the Medupe City museum once their modules are
-      emptied out.
+- [~] Bridge ships (The Brick, Hyperion): store at the Medupe City museum once their modules are
+      emptied out. **The Brick retired 2 Dec 2026**, her modules still fitted (strip them when
+      another hull needs one).
 - [ ] Bridge ship (Astroforge): sell once the Hephaestus is operational.
 - [x] Settle the Pacifier's bounties before any activity in secure space — turned out to be an
       **impound**, not just a Hot flag; cleared 23 Sept (`ClearImpound`, §2, §4).
@@ -1567,7 +1696,8 @@ Moved to `Engineers & Materials.md` (25 Sept 2026).
 | Astroforge | Imperial Clipper | Mining | Sold in Phase 5 (replaced by Hephaestus) |
 | Pacifier | Imperial Clipper | Combat / trade | Combat trainer, then becomes the Diplomat in Phase 6 |
 | Dart | Imperial Courier | Taxi | Kept (Dart v2) |
-| The Brick | Type-9 Heavy | Trade CGs | Bridge ship, stored at the museum in Phase 5 (replaced by Cornucopia) |
+| The Brick | Type-9 Heavy | Trade CGs | **Retired to the Medupe City museum 2 Dec 2026** (replaced by Cornucopia) |
+| Cornucopia | Imperial Cutter | Bulk trade | **Bought 2 Dec 2026** (Phase 5) |
 | Hyperion | Asp Explorer | Exploration | Bridge ship, stored at the museum **once the Marco Polo's exploration kit is fitted** (decided 7 Oct) |
 
 > Bridge "The Brick" → Cornucopia: The Brick covers trade CGs until the Cornucopia arrives.
@@ -1626,7 +1756,10 @@ merit grinding.
       (17 Oct 17:47) on massacre stacks and donations, then 100 %; the promotion mission was a
       **delivery**: 63 superconductors for the Imperial fleet (`Mission_Collect_RankEmp`, Cubeo
       Patron's Principles), bought at Fefra's Legacy, 11 min.
-- *Next: Marquis.* Same method — check the boards for a `RankEmp` mission once the bar is full.
+- [x] **Marquis — 9 Nov 2026** (§4).
+- [x] **Duke — 24 Nov 2026, 22:29 UTC.** 92 % on 22 Nov, twelve donations on 24 Nov, then a
+      courier `Mission_Courier_RankEmp` from **Prismatic Imperium** (Kessel Platform, HIP 3254 →
+      Medupe City, 7 min). **Imperial Cutter unlocked.** Next rank, Prince: no goal set.
 - [ ] Push reputation with one Imperial faction in a dense system to **Allied**.
 - [ ] Missions for minor Imperial factions in Aisling space (stacks PP and Navy progress); trade
       and delivery missions count too.
@@ -1737,7 +1870,8 @@ Directionless), which funds what follows.
 - [ ] Sell the data at an Aisling system for exploration and exobiology merits.
 
 **Meanwhile**
-- [ ] The Brick stays available for any trade CG that starts up.
+- [x] ~~The Brick stays available for any trade CG that starts up.~~ Retired 2 Dec 2026: the
+      Cornucopia takes the trade CGs from now on.
 
 **📍 Checkpoint 2 — Guardian technology is unlocked**
 - [ ] Guardian FSD Booster and shield reinforcement unlocked.
@@ -1782,17 +1916,21 @@ Directionless), which funds what follows.
 
 #### Phase 5 — Duke and the Cutter family
 
-Reminder: class-6 FSD, class-7 distributor. Slot plan to confirm from the Inara export on first
-purchase.
+Cutter slot plan confirmed from the journal on the first purchase (2 Dec 2026): class-7 FSD,
+class-7 distributor — details in `Shipyard.md`, Cornucopia card.
 
-- [ ] Reach Duke rank.
-- [ ] Cutter #1: Cornucopia (annex B6, §5.7). Run a full trade CG with her, then sell The Brick.
+- [x] Reach Duke rank — ✔ 24 Nov 2026 (§4).
+- [x] Cutter #1: Cornucopia (annex B6, §5.7) — ✔ **bought 2 Dec 2026** at Kenig City and engineered
+      the same evening (§2, §4; slot plan and gaps in `Shipyard.md`). **The Brick retired to the
+      museum the same day** (Tonton Marcel), without waiting for a trade CG run, and never sold
+      (rule 1, §3).
+- [ ] Cornucopia: first trade CG, profit/h measured (Checkpoint 5).
 - [ ] Cutter #2: Hephaestus (annex B7, §5.7), Rhino optional. Sell Astroforge once the
       Hephaestus beats her on profit/h and merits/h.
 - [ ] Cutter #3: Charybdis (annex B8, §5.7).
 
 **📍 Checkpoint 5 — the big Gutamaya haulers are running**
-- [ ] The Brick retired to the museum and Astroforge sold.
+- [~] The Brick retired to the museum ✔ (2 Dec 2026); Astroforge sold.
 - [ ] Cornucopia, Hephaestus and Charybdis measured on their key indicator.
 
 #### Phase 6 — 100% Gutamaya completion
@@ -1840,9 +1978,9 @@ it until one is.
 
 | Activity | Context | Today | At completion |
 |---|---|---|---|
-| Bulk trade | Missions, CGs, colonisation, PP | The Brick | Cornucopia |
+| Bulk trade | Missions, CGs, colonisation, PP | Cornucopia (since 2 Dec) | Cornucopia |
 | Pad-M freight | Missions, colonisation | Hyperion (limited) | Soteria |
-| Power goods | PP2 | Pacifier / The Brick | Diplomat |
+| Power goods | PP2 | Pacifier / Cornucopia | Diplomat |
 | Laser & core mining | Missions, CGs, PP2 | Astroforge | Hephaestus |
 | Surface mining (Rhino) | Since 09/2026 | — | Hephaestus |
 | Bounties, assassinations, massacres | Missions, CGs, PP2 | Pacifier (Low RES) | Nemesis |
@@ -1864,7 +2002,7 @@ it until one is.
 
 | CG type | Ship | Bridge |
 |---|---|---|
-| Delivery, construction, colonisation | Cornucopia (L) or Soteria (M) | The Brick |
+| Delivery, construction, colonisation | Cornucopia (L) or Soteria (M) | — (Cornucopia since 2 Dec) |
 | Minerals | Hephaestus | Astroforge |
 | Bounty hunting | Nemesis | Pacifier |
 | Combat obligations | Charybdis | Nemesis |

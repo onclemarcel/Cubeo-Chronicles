@@ -36,7 +36,7 @@ by the game at all are marked "—".*
 | Marsha Hicks, Mel Brandon | Ship (Colonia) | Hicks **Invited**, Brandon Known (14 Nov 2026) | Not in the plan (Colonia) | — |
 | Domino Green (Orishis, The Jackrabbit) | Odyssey | **Unlocked** (`EngineerProgress`, 12 Nov 2026) — **Extra Backpack Capacity applied 19 Nov** | **Heist Maverick slot 1** (Extra Backpack Capacity, `On-Foot.md` §2.1); opens Kit Fowler | Done — Apex shuttles (155 ly), 5 Push delivered 11 Nov |
 | Kit Fowler (Capoya, The Last Call) | Odyssey | **Unlocked** (visit 22 Nov 2026 22:49; *Invited* after 5 Opinion Polls sold, `EngineerProgress` 22:44) | Step on the way to Yarden Bond — his own mods (melee, ammo, shield regen) not in the build | Done — 5 Surveillance Equipment delivered 22 Nov → Yarden Bond |
-| Yarden Bond (Bayan, Salamander Bank) | Odyssey | **Unlocked** (visit 23 Nov 2026 22:27; *Invited* after 5 Smear Campaign Plans sold at Akers Station, Senones) — **Improved Jump Assist applied 23 Nov** | **Heist Maverick slots 2–3** (Improved Jump Assist ✔, Quieter Footsteps) | **Quieter Footsteps:** 2 Patrol Routes short (3 of 5) |
+| Yarden Bond (Bayan, Salamander Bank) | Odyssey | **Unlocked** (visit 23 Nov 2026 22:27; *Invited* after 5 Smear Campaign Plans sold at Akers Station, Senones) — **Improved Jump Assist applied 23 Nov, Quieter Footsteps 2 Dec** | **Heist Maverick slots 2–3** (Improved Jump Assist ✔, Quieter Footsteps ✔) | Done |
 | Jude Navarro (Aurai, Marshall's Drift) | Odyssey | Known | Opens Terra Velasquez; Dominator mods later | 10 restore/reactivation missions |
 | Terra Velasquez (Shou Xing, Rascal's Choice) | Odyssey | — | Opens Oden Geiger; Dominator mods later | Via Navarro (5 Genetic Repair Meds), then 6 covert theft/heist missions |
 | Oden Geiger (Candiaei, Ankh's Promise) | Odyssey | — | **Heist Maverick slot 4** (Improved Battery Capacity; Night Vision the alternative) | Via Velasquez (15 Financial Projections), then sell 20 Biological Samples / Employee Genetic Data / Genetic Research |
@@ -132,7 +132,9 @@ delivery that reveals the next one.*
       an anarchy bartender does:** sold at **Akers Station, Senones** (anarchy Orbis, Diamond
       Frogs), 22:11, 130,000 CR → *Invited* → **Unlocked** on the visit (22:27).
       **Improved Jump Assist applied** the same visit (Heist Maverick slot 2).
-  - [ ] **Quieter Footsteps** (slot 3) — **2 Patrol Routes short** (3 of 5). Patrol Routes come
+  - [x] **Quieter Footsteps** (slot 3) — ✔ **applied 2 Dec 2026** (16:27–16:29; Patrol Routes
+        from a 25 Nov salvage mission reward, `On-Foot.md` §2.1). Kept for reference: earlier
+        it was 2 Patrol Routes short (3 of 5). Patrol Routes come
         from military-type data: CMD/SEC buildings' data ports (Tonton Marcel, from the Odyssey
         Map Guide: Military 1 and 4, Extraction 1 and 2, Industrial 5, High Tech 1 have two ports
         per CMD/SEC building), or a mission reward. Systems rich in those settlements:
