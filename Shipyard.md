@@ -416,8 +416,8 @@ purchase" note of annex B6:
 - Utility: 8 tiny hardpoints; no medium/large weapon hardpoints kept (the two stock small pulse
   lasers sold).
 - As fitted: cargo in 8, 8, 6, 5, 5, 4, 3 (**664 t**, last `Loadout` 21:41); fuel scoop 6A and
-  Prismatic 6A in the other two size-6 slots — **728 t** with a 6E rack in place of the scoop
-  (`Loadout` 18:35); supercruise assist in the size 1; 2× shield cell bank 5A in the military
+  Prismatic 6A in the other two size-6 slots. The scoop is for the engineer trip only: **swap it
+  for the 6E rack before any trade run → 728 t** (`Loadout` 18:35); supercruise assist in the size 1; 2× shield cell bank 5A in the military
   slots. **1,678 t, 37.3 ly** unladen.
 
 **Against the B6 spec**
@@ -430,8 +430,8 @@ purchase" note of annex B6:
 - [x] Sensors 7D Lightweight G5 (Farseer, then Lei Cheung).
 - [~] Thrusters 8A **Dirty Drive G3 + Drag Drives** (Farseer's cap). G5 needs another engineer
       (Professor Palin; see The Brick's old "later plan" and `Engineers & Materials.md`).
-- [~] FSD **7A SCO, Increased Range G5** — a CG reward kept in storage since mid-October, put to use
-      here. **Mass Manager** (spec) forgotten at Deciat on 2 Dec: add it on the next Farseer visit.
+- [~] FSD **7A SCO, Increased Range G5** — the CG 861 reward (Brewer Corporation, `Community Goals.md`),
+      stored at Kenig City since 15 Oct. **Mass Manager** (spec) forgotten at Deciat on 2 Dec: add it on the next Farseer visit.
 - [ ] Guardian FSD Booster 5H — needs a Guardian unlock (Tech Broker) and a size-5 slot, i.e.
       32 t of cargo. Weigh the range against the tonnage before fitting.
 - [ ] Power plant: **7A Overcharged G1 for now** — G1 barely powers the two cell banks and four

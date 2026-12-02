@@ -23,7 +23,7 @@
 | **864** Faulcon DeLacy Trade Initiative (Homer Platform, AD Leonis) | Trade (delivery) | 22 → 29 Oct 2026 | The Brick | **9,836 t** | **Top 25 %** | 13,911 | **250,000,000 CR** (29 Oct) |
 | **862** Faulcon DeLacy Exploration Initiative (Magrathea II, HD 232819) | Exploration (data sales) | 22 → 29 Oct 2026 | Marco Polo | **744** (≈14.0M CR of data) | **Top 25 %** | 9,262 | **310,000,000 CR** (29 Oct) |
 | **863** Faulcon DeLacy Mining Initiative (Davies High, Reorte) | Mining (delivery) | 22 → 29 Oct 2026 | Astroforge | **228 t** Osmium | **Top 50 %** | 8,535 | **140,000,000 CR** (29 Oct) |
-| **861** Brewer Corporation Jump Satellite Initiative (Zero Squared, HIP 74116) | Trade (delivery) | 8–11 Oct 2026 | The Brick | **26,530 t** | **Top 25 %** | 11,810 | **200,000,000 CR** (11 Oct) + SCO FSDs size 4–7 (not located yet) |
+| **861** Brewer Corporation Jump Satellite Initiative (Zero Squared, HIP 74116) | Trade (delivery) | 8–11 Oct 2026 | The Brick | **26,530 t** | **Top 25 %** | 11,810 | **200,000,000 CR** (11 Oct) + SCO FSDs size 4–7 (moved to Kenig City 15 Oct; the 7A fitted to the Cornucopia 2 Dec) |
 | **860** Eliminate criminal pilots in Redonesses (Sword of Iustitia) | Combat (kill bonds) | 6–8 Oct 2026 | Pacifier | **19,122,798 CR** of bonds | **Top 25 %** | 8,849 | **220,000,000 CR** (8 Oct) |
 | **859** Wreaken Calls for Sourced Materials… (Metz Enterprise, Ega) | Trade (delivery) | → 18 Sept 2026 | The Brick | **15,918 units** | **Top 25 %** | — | **170,000,000 CR** (18 Sept) |
 
@@ -271,10 +271,12 @@ Squared. Hauling profit on top: **≈1.36 billion CR** over 35 runs (journal `Ma
 
 - **Rewards:** Top 75 % → pre-engineered SCO FSDs **size 4 and 5** (Increased Range + Fast
   Boot, experimentals unlocked); **Top 50 % → also size 6 and 7**, plus credits by tier. Size 5
-  = Corsairs (Nemesis, Soteria, Aegis) and Clippers; **size 6 = the three Cutters**
-  (Cornucopia, Hephaestus, Charybdis). Target was Top 50 % — thresholds on 8 Oct: Top 50 % from
+  = Corsairs (Nemesis, Soteria, Aegis) and Clippers; **size 7 = the Cutters** (journal, first
+  Cutter bought 2 Dec 2026 — not size 6 as first thought). Target was Top 50 % — thresholds on 8 Oct: Top 50 % from
   ~3,645 t, Top 25 % from ~6,912 t; aim 10,000 t+.
-  - [ ] **Locate the four SCO FSDs** — not in storage on 11 Oct (playbook, §2).
+  - [x] **SCO FSDs located** — not in storage on 11 Oct; moved to Kenig City (ICZ EG-O b6-2) on
+        15 Oct, the night the Nemesis was bought there (`FetchRemoteModule`, sizes 3–7). **The
+        size 7 went into the Cornucopia on 2 Dec** (`Shipyard.md`).
 - **Commodity:** contribution counts tonnes, so any of the four works. Zero Squared buys:
   Superconductors 65,510 · Power Generators 23,880 · Semiconductors 10,840 · Computer
   Components 7,080 CR. Profit per 758 t run: Superconductors ≈44.6M, Power Generators ≈16.5M,
