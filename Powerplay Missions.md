@@ -18,36 +18,69 @@
 | | |
 |---|---|
 | Power | Aisling Duval — pledged |
-| Rank | **63** (`PowerplayRank`, 2 Dec 2026 16:03 UTC) |
+| Rank | **63** (`PowerplayRank`, 2 Dec 2026 16:03 UTC; unchanged at the 3 Dec tick) |
 | Merits | **481,440** (`PowerplayMerits`, 2 Dec 2026 16:03 UTC) |
 | Target | ✔ **Rank 34 reached 7 Nov 2026 11:37** (≈247,000 merits) — Prismatic Shields unlocked for Phase 4 (§5.4). No next rank target set yet |
 
 ---
 
-## 1. THIS WEEK — tick of Thursday 26 November 2026
+## 1. THIS WEEK — tick of Thursday 3 December 2026
 
 *Reset at every Thursday tick: delete last week's rows, after moving each result into its card's
-Stats line (§4).* The 19 Nov week (**10 of 10**, Rank 56) is in the cards' Stats.
+Stats line (§4).* The 26 Nov week (**10 of 10**, Rank 63) is in the cards' Stats.
 
-*Read 29 Nov 21:57 UTC from the Powerplay screen (5 screenshots, HIP 7869), **3 d 9 h left**
-(ends Thu 3 Dec ≈07:00 UTC). Ten assignments, all doable in a ship; three done on 28 Nov.
-**✔ Week closed 10 of 10 on 2 Dec 16:03 UTC** — 30,000 bonus merits, 429,230 → 481,440
-(+52,210), Rank 56 → 63 (`In-Game Operations.md` §4, 29–30 Nov and 2 Dec). Plan
-the open ones: `python tools/pp_week.py` (**Card** = kind of work, **System(s)** = a system or
+*Read 3 Dec 16:54 UTC from the Powerplay screen (10 screenshots, Medupe City), **6 d 14 h left**
+(ends Thu 10 Dec ≈07:00 UTC). Ten assignments, **32,000 bonus merits** in all; two bounty
+assignments (vouchers only need to be *earned*, not cashed). Plan the open ones:
+`python tools/pp_week.py` (**Card** = kind of work, **System(s)** = a system or
 `reinforcement` / `undermining` / `acquisition`, **Status** = `done / target`).*
 
 | # | Assignment | Card | System(s) | Status | Merits |
 |---|---|---|---|---|---|
-| 1 | Scan ships and wakes (*Analysez vaisseaux et sillages…*) — 12 scans at Karsuki Ti (+7 each), paid 28 Nov 14:42 | 4.2 | Karsuki Ti | ✔ | 2,000 |
-| 2 | Transport power goods (*Transport de marchandises énergétiques…*) — 8 sealed contracts, West Market (Karsuki Ti) → Chadbourne Station, paid 28 Nov 14:57 | 4.10 | Reddis | ✔ | 2,000 |
-| 3 | Sell rare goods (*Vendez des marchandises rares…*) — 10 Karsuki Locusts at Olahus Port, paid 28 Nov 15:02 | 4.1 | Reddis | ✔ | 2,000 |
-| 4 | Scan megaships (*Analysez des méga-vaisseaux dans des système…*) — Karsuki Ti, Reddis ×2, HIP 7869 (28 Nov), then Li Chi, HIP 6703, Qetesh, Ix Chowagit ×2 (+468 each), paid 29 Nov 22:46 | 4.9 | reinforcement | ✔ 9 / 9 | 2,400 |
-| 5 | Scan megaships in **acquisition** systems (*…dans des systèmes Acquisition*) — player megaships don't count. Found on the way: Tacahuti A 5 and A 9 (30 Nov), Eingasan B 5, Bulkabil A 2 and A 3 c, LTT 518 3, Ferenchia A 1, LTT 8758 1 d, Tawilo 8, HR 8268 3 (2 Dec), +900 each, paid 2 Dec 16:03 | 4.9 | acquisition | ✔ 10 / 10 | 4,400 |
-| 6 | Hack holoscreens in the ports of **reinforcement** systems — 8, done at **Moosey's Rest, Shui Wei Sector TY-R b4-6** (Exploited, Lavigny-Duval screens) instead of Qetesh, a relog after each hack (+100 each), paid 29 Nov 23:02 | 4.7 | Shui Wei Sector TY-R b4-6 | ✔ 8 / 8 | 2,400 |
-| 7 | Recover cargo in **reinforcement** systems — Power emission signals in HIP 7869 (Fortified); 9 wreckage, 4 cryo pods, 3 black boxes handed in at Malvern Dock, same system, paid 29 Nov 22:11 (the journal shows a second +2,800 that is taken back two lines later — a display duplicate) | 4.4 | HIP 7869 | ✔ | 2,800 |
-| 8 | Recover cargo in **undermining** systems — Power emission signals in **Jumuzgo** (and CD-65 76); 6 cryo pods, 8 wreckage, 2 black boxes handed in at **Abe Dock, Shapsugabus** (Aisling Fortified), paid 30 Nov 22:34. Containers sold in the rival system itself (Vess Hub, Jumuzgo) pay credits only | 4.4 | Jumuzgo | ✔ | 3,600 |
-| 9 | Transport power goods to **undermining** systems — 10 *Programmes d'Aisling* collected at Bessel Dock, **Munshin** (Stronghold, 29 Nov), delivered at **Artsutanov Station, Jumuzgo**, paid 30 Nov 21:45 | 4.3 | Jumuzgo | ✔ | 3,600 |
-| 10 | Kill rival Power members (*Tuer des membres d'une puissance rivale dans…*) — **Untup** (acquisition, unoccupied), Nemesis: nav beacon scan, then 11 rival ships in 15 min (172–302 merits each), paid 2 Dec 12:04 | 4.13 | Untup | ✔ 11 / 11 | 4,800 |
+| 1 | Earn bounties in **acquisition** systems (*Obtenez des primes dans des systèmes Acquisition*) — vouchers earned, cashing not needed | 4.5 | Shui Wei Sector VT-R b4-1 | 0 / 193,876 CR | 4,800 |
+| 2 | Kill rival Power members in **acquisition** systems (*Tuer des membres d'une puissance rivale dans des systèmes en proie à une acquisition*) | 4.13 | Shui Wei Sector VT-R b4-1 | 0 / 9 | 4,800 |
+| 3 | Transport power goods to **reinforcement** systems — 12 *Contrats sous scellés d'Aisling*, collected in an Aisling Stronghold, delivered to a contact in a reinforcement system | 4.10 | Reddis | 0 / 12 | 2,000 |
+| 4 | Scan megaships in **reinforcement** systems — player megaships don't count | 4.9 | reinforcement | 0 / 11 | 2,400 |
+| 5 | Sell rare goods in **reinforcement** systems — bought and sold in different systems | 4.1 | Reddis | 0 / 9 | 2,000 |
+| 6 | Earn bounties in **reinforcement** systems (*…systèmes Reinforcement*) — vouchers earned, cashing not needed | 4.5 | Shui Wei Sector TY-R b4-6 | 0 / 259,283 CR | 3,200 |
+| 7 | Scan ships and wakes in **Col 285 Sector XJ-O b20-4** — 11 scans (ships, low- and high-energy wakes; an FSD wake scanner is needed for high-energy wakes), data handed in to any system friendly to Aisling | 4.2 | Col 285 Sector XJ-O b20-4 | 0 / 11 | 2,000 |
+| 8 | Hack holoscreens in the ports of **reinforcement** systems — 9, recon limpets | 4.7 | Shui Wei Sector TY-R b4-6 | 0 / 9 | 2,400 |
+| 9 | Kill rival Power members in **Shui Wei Sector VT-R b4-5** — ships or people | 4.13 | Shui Wei Sector VT-R b4-5 | 0 / 8 | 4,800 |
+| 10 | Recover cargo in **Shui Wei Sector VT-R b4-5** — 10 research-operation containers (black boxes, personal effects, wreckage), delivered to **HIP 12766** (the screen shows 0 / 0) | 4.4 | Shui Wei Sector VT-R b4-5 | 0 / 10 | 3,600 |
+
+**Plan (3 Dec, three ships, three outings).** Spansh's Powerplay states lag behind the game (it
+still showed Untup as Patreus Exploited, yet the game treated it as acquisition on 2 Dec):
+check each named system's state in the galaxy map (Powerplay view) before flying there.
+
+1. **Marco Polo — the home loop** (88 t, 68 ly; no limpets needed), rows 3, 4, 5, 7 —
+   **8,400 merits**, ≈6 jumps: Medupe City → **Col 285 Sector XJ-O b20-4** (6.4 ly, Fortified,
+   low security: 11 ship scans at the nav beacon — ship scans alone are enough, as on 28 Nov
+   without a wake scanner) → **Purungurawn** (2 megaships) → **Lambda-1 Tucanae** (4) →
+   **Karsuki Ti** (5 megaships; at **West Market** collect 12 sealed contracts and buy 9 Karsuki
+   Locusts: 21 t, too much for the Dart) → **Reddis** (contracts at **Chadbourne Station**,
+   Locusts at **Olahus Port**, as on 28 Nov; 2 spare Croppers if a megaship is missing) →
+   Cubeo. Megaship list from the journals (pre-tick): confirm on arrival.
+2. **Dart — Shui Wei, the quiet jobs first**, rows 8 and 10 — **6,000 merits**: Medupe City →
+   **Shui Wei Sector TY-R b4-6** (62.8 ly, 2 jumps): 9 holoscreens at **Moosey's Rest** (pad
+   M, 1,444 ls — Lavigny-Duval screens, a relog after each hack, as on 29 Nov); then buy
+   collector limpets → **Shui Wei Sector VT-R b4-5** (16.5 ly): Power emission signals, 10
+   containers (the 20 t hold takes 10 containers + limpets once the recon limpets are spent) →
+   **HIP 12766** (4.2 ly), **Regiomontanus Holdings** (Coriolis, 638 ls, shipyard).
+   **Do the wrecks in VT-R b4-5 before any kill there:** kills in a Lavigny-Duval system are
+   murders (card 4.13), and the police would then hunt the Dart during the salvage.
+3. **Nemesis — Shui Wei, the combat**, rows 1, 2, 6, 9 — **17,600 merits**: transfer the
+   Nemesis to **Regiomontanus Holdings, HIP 12766** while the Dart works (≈52 ly), swap there,
+   then:
+   - **Shui Wei Sector TY-R b4-6** (Aisling Exploited, Lavigny-Duval present, low security):
+     259,283 CR of bounties (weapons-fire signals near the star beat the nav beacon, card 4.5;
+     wanted rival ships count too, as at Gadagombiri).
+   - **Shui Wei Sector VT-R b4-1** (acquisition, Lavigny-Duval present, low security, 14.6 ly
+     from VT-R b4-5; outpost Theodorsen Arsenal): 9 rival kills and 193,876 CR of bounties at
+     Power convoy / weapons-fire signals. Fallbacks: Shui Wei Sector XO-R b4-4 (15.4 ly from
+     VT-R b4-5) or UT-R b4-0 (13.4 ly), same profile.
+   - **Shui Wei Sector VT-R b4-5 last:** 8 Lavigny-Duval kills at Power convoy distress signals
+     (17 Oct: two convoys in 15 min). Murders: Wanted with The 10th Legion, don't dock there.
+     Back to HIP 12766 (4.2 ly) to swap and transfer home.
 
 ---
 
@@ -296,8 +329,9 @@ specific week — the week's progress lives in §1.*
   the Marco Polo into the Nemesis's 12 t) — rares and bounties in one trip with the combat hull.
 - **Shortcut:** it has been **Karsuki Locusts every time** (18× at West Market, Karsuki Ti, 915 CR)
   — go straight there. HIP 7311 (Fan Base) is one jump away and sells them at a small profit.
-- **Stats:** 5 runs · +3,600 merits (+2,000 for the "sell in Aisling systems" variant) · last:
-  22 Nov, **Eranin** (12 Pearl Whisky at 2,310) → **Planck Horizons, LP 684-17** (2,541 each),
+- **Stats:** 6 runs · +3,600 merits (+2,000 for the "sell in Aisling systems" variant) · last:
+  28 Nov, **Karsuki Ti** (West Market, 10 Locusts at 915) → **Olahus Port, Reddis** (944 each),
+  **+2,000** at 15:02, Dart, with the sealed-contract run. 22 Nov, **Eranin** (12 Pearl Whisky at 2,310) → **Planck Horizons, LP 684-17** (2,541 each),
   carried in the Nemesis with the bounty run — **+3,600** at 20:47, Rank 55. 20 Nov, **Karsuki Ti** (9 Locusts at 732) → **Tsiolkovsky Ring, Fire Fade** (Stronghold,
   1,210 each), bought 13:24, paid 13:51 — **+2,000**, between donation stops. 12 Oct, **Karsuki Ti** (West Market) →
   **HIP 7311** (Fan Base, unoccupied), bought 23:48, sold 23:56 — ~18 min from Grushin
@@ -315,7 +349,8 @@ specific week — the week's progress lives in §1.*
   — escaped on the Clipper's speed.
 - **Easy in passing:** every ship targeted in an Aisling system pays **+7 merits** per scan, so
   any combat session there fills this assignment without trying (16 Oct, Osane massacre stack).
-- **Stats:** 3 runs · +2,000 merits each · last: 22 Nov, **LHS 378** ("ships and wakes in a
+- **Stats:** 4 runs · +2,000 merits each · last: 28 Nov, **Karsuki Ti** — 12 ship and wake scans
+  (+7 each), paid 14:42, Dart, Rank 57. 22 Nov, **LHS 378** ("ships and wakes in a
   named system" variant) — 6 ships targeted at the nav beacon, 2 more at McCoy Platform, paid
   18:15, **4 min**; handed in by itself (no Power contact visit). 16 Oct, **Osane** (Stronghold), during the
   massacre stack — paid 01:36. 18 Sept: HIP 3254 — scan done 11:18 (visit 11:12–11:24).
@@ -331,7 +366,9 @@ specific week — the week's progress lives in §1.*
 - **Variant — Aisling press dossiers → acquisition system (30 Oct):** collect
   `aislingmediamaterials` ("Dossiers de presse d'Aisling", 10 at Medupe City) and deliver them in
   an **unoccupied** system: Martinez City, Col 285 Sector AV-M b21-0, one jump — 7 min, +3,600.
-- **Stats:** 2 runs · +3,600 merits each · last: 30 Oct, Medupe City → **Martinez City** (Col 285
+- **Stats:** 3 runs · +3,600 merits each · last: 29–30 Nov, 10 programmes collected at Bessel Dock,
+  **Munshin** (Stronghold) → **Artsutanov Station, Jumuzgo** (undermining), paid 30 Nov 21:45,
+  Dart. 30 Oct, Medupe City → **Martinez City** (Col 285
   Sector AV-M b21-0), 15:31–15:38. 18 Sept: **Vargerson** (Browncoat Refuge; exploited by
   A. Lavigny-Duval + Aisling) — collected 12:03, delivered 12:21, ~18 min. Route out via Ehlanda /
   Gliese 54.3 / Tehuenef, back via HIP 6616 / Kaukamal / Hernovacle.
@@ -373,7 +410,11 @@ specific week — the week's progress lives in §1.*
   holds black boxes, wreckage and escape pods for collection limpets — sometimes guarded (HR 5632,
   threat 4: shields down, a reboot-repair). Every item also pays PP merits at hand-in (228–520
   per batch), assignment or not.
-- **Stats:** 3 assignments · +2,800 merits each · last: 20 Nov, **HR 5632** (Fortified) — four
+- **Stats:** 5 assignments · +2,800 merits (undermining variant: **+3,600**, hand-in in a friendly
+  system) · last: 29–30 Nov, Dart (20 t hold — pods jettisoned when full): **HIP 7869** →
+  Malvern Dock, same system, +2,800 (29 Nov 22:11); **Jumuzgo** (rival) → **Abe Dock,
+  Shapsugabus**, +3,600 (30 Nov 22:34) — what was sold at Vess Hub in Jumuzgo itself paid credits
+  only. 20 Nov, **HR 5632** (Fortified) — four
   emission drops in the Nemesis (collection limpets), handed in at **Roentgen Orbital** 17:03:
   2 black boxes, 6 wreckage, 6 pods. Earlier the same day, a HIP 3254 drop (handed in at Kessel
   Platform, +982 merits) and a first HR 5632 one (handed in at Hale Gateway, Tripitaka) did not
@@ -477,7 +518,9 @@ specific week — the week's progress lives in §1.*
   - **One screen in the whole system is common** (22 Nov, **LHS 378**, Exploited; Mahon, Winters,
     Grom, Archer present): McCoy Platform had none, Ericsson Beacon a single one (Mahon). Use
     the relog loop above rather than eleven drops.
-- **Stats:** 3 assignments · +2,400 merits each · last: 22 Nov, **LHS 378**, Ericsson Beacon —
+- **Stats:** 4 assignments · +2,400 merits each · last: 29 Nov, **Moosey's Rest, Shui Wei Sector
+  TY-R b4-6** (Lavigny-Duval screens) — 8 hacks × 100, a relog after each, 22:52–23:02, Dart.
+  22 Nov, **LHS 378**, Ericsson Beacon —
   11 hacks × 65 on one Mahon screen by relogging, 18:19–18:33, ~14 min, **no fines**, paid
   18:33. 26 Oct, **Amaneque** again (Gilliland
   Colony) — 8 hacks, one per drop, 11:17–11:31, ~14 min, **no fines**. First: +2,400 (+ 5 × 100 and 7 × 65 per hack), 25–26 Sept,
@@ -722,7 +765,8 @@ specific week — the week's progress lives in §1.*
   - [ ] Deliver to the target system's station.
 - **Pitfalls:** none met — 6–7 min from collection to delivery. A bigger load pays a bit more on
   top (+180 for 30, +37 for 12).
-- **Stats:** 3 runs · +2,000 merits each · last: 20 Nov, **Medupe City** (10 contracts, 13:17,
+- **Stats:** 4 runs · +2,000 merits each · last: 28 Nov, 8 contracts from **West Market, Karsuki
+  Ti** → **Chadbourne Station, Reddis**, paid 14:57, Dart. 20 Nov, **Medupe City** (10 contracts, 13:17,
   Nemesis) → **Kessel Platform, HIP 3254** (Stronghold, 13:32; first docking denied, no space),
   via Karsuki Ti — likely the week's *"Transport de marchandises énergétiques"*. 13 Oct, Wheelock Settlement, **Zeaex**
   (Stronghold, 00:42) → **Banks Port, Khepri** (Exploited, four Powers present — undermined,
@@ -857,7 +901,9 @@ specific week — the week's progress lives in §1.*
   were **Wanted** (Nakato Kaine, Winters, Mahon): **legal kills with bounties**, no murders — the
   opposite of a rival-held system. 89–134 merits per kill, **+3,200** after ≈10 kills
   (20:21–20:51, 30 min). The bounties were paid at Gooch Survey.
-- **Stats:** 3 assignments · last: 20–21 Nov, **HR 5632** (Aisling Fortified, six Powers
+- **Stats:** 4 assignments · last: 2 Dec, **Untup** (acquisition, unoccupied) — Nemesis, nav beacon
+  scan, then 11 rival ships in 15 min (172–302 merits each), +4,800 at 12:04, no hull damage.
+  20–21 Nov, **HR 5632** (Aisling Fortified, six Powers
   present) — Nemesis in Power emission drops and convoy distress signals: 8 rival ships, all
   wanted (legal kills, bounties 400–800 CR): Torval Eagle, Grom Eagle, Grom Type-9 (convoy), Mahon
   Python on 20 Nov 16:24–16:57; Lavigny-Duval Viper and Anaconda, Torval Anaconda ×2 on 21 Nov

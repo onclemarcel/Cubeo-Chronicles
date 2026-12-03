@@ -9,17 +9,25 @@ assignment, filled in after the Thursday tick:
   | 2 | Scan megaships | 4.9 | reinforcement | 3 / 11 | 2,400 |
 
   Card       the mission card (§4) - it gives the kind of work:
-             4.1 rare goods, 4.2 ship scans, 4.5 bounties, 4.6/4.7
-             holoscreens, 4.9 megaships (others are listed, not routed)
+             4.1 rare goods, 4.2 ship scans, 4.4 cargo recovery, 4.5
+             bounties, 4.6/4.7 holoscreens, 4.9 megaships, 4.13 rival
+             kills (others are listed, not routed)
   System(s)  a system name, or a condition: reinforcement (Aisling-
-             controlled), undermining (controlled by another Power)
+             controlled), undermining (controlled by another Power),
+             acquisition (unoccupied, Aisling present)
   Status     "done / target" ("0 / 357,941 CR" works); "✔" = finished
 
 and plans one route from the current system (journal) through:
   * every system named by an open assignment, with its tasks and the
     useful stations (Spansh);
-  * a rival-controlled system with an orbital station for holoscreens
-    "undermining" - a system already on the route if one qualifies;
+  * for each open assignment given as a condition (rare goods, bounties,
+    holoscreens, rival kills), one system that meets it - a system
+    already on the route if one qualifies, else the cheapest detour
+    (Spansh corridor search). Rules: bounties need a populated system
+    that isn't anarchy (low security preferred); holoscreens need an
+    orbital port, and in an Aisling or acquisition system a rival Power
+    present; rival kills need a rival Power present; rare goods need a
+    market and must not be the --rare-source system;
   * the megaships still to scan (waypoint_route.py: Inara paste in
     tools/inara_megaships.txt, journals, known paid systems);
   * the rare-goods source (--rare-source), placed before the sale system.
@@ -53,8 +61,12 @@ POWERS = ("A. Lavigny-Duval", "Aisling Duval", "Archon Delaine",
           "Denton Patreus", "Edmund Mahon", "Felicia Winters",
           "Jerome Archer", "Li Yong-Rui", "Nakato Kaine", "Pranav Antal",
           "Yuri Grom", "Zemina Torval")
-CARD_KIND = {"4.1": "rare", "4.2": "shipscan", "4.5": "bounty",
-             "4.6": "holo", "4.7": "holo", "4.9": "megaship"}
+CARD_KIND = {"4.1": "rare", "4.2": "shipscan", "4.4": "cargo",
+             "4.5": "bounty", "4.6": "holo", "4.7": "holo",
+             "4.9": "megaship", "4.13": "kills"}
+# condition-based assignments picked a system for, strictest first
+PICKED = ("holo", "kills", "bounty", "rare")
+CORRIDOR = 25.0                    # ly either side of the route
 ROUTED = set(CARD_KIND.values())
 ORBITAL = ("Coriolis Starport", "Orbis Starport", "Ocellus Starport",
            "Dodec Starport", "Asteroid base", "Outpost")
@@ -112,6 +124,51 @@ def is_rival(s):
     p = s.get("controlling_power")
     return bool(p) and p != POWER and \
         s.get("power_state") in CONTROL_STATES.split(",")
+
+
+def rivals_present(s):
+    return [p for p in s.get("power") or [] if p != POWER]
+
+
+def meets(s, cond):
+    """Does system record s meet a Powerplay condition?"""
+    if cond == "reinforcement":
+        return s.get("controlling_power") == POWER and \
+            s.get("power_state") in CONTROL_STATES.split(",")
+    if cond == "undermining":
+        return is_rival(s)
+    if cond == "acquisition":
+        return not s.get("controlling_power") and \
+            POWER in (s.get("power") or [])
+    return False
+
+
+def suits(s, row, stations, exclude=()):
+    """Does system s suit this assignment (condition + kind rules)?"""
+    if s["name"] in exclude or not meets(s, row["cond"]):
+        return False
+    kind = row["kind"]
+    if kind == "holo":
+        return bool(orbitals(stations)) and (
+            row["cond"] == "undermining" or bool(rivals_present(s)))
+    if kind == "kills":
+        return row["cond"] == "undermining" or bool(rivals_present(s))
+    if kind == "bounty":
+        return (s.get("population") or 0) > 0 and \
+            s.get("security") not in (None, "Anarchy")
+    if kind == "rare":
+        return (s.get("population") or 0) > 0 and any(
+            st.get("has_market") and st.get("type") != "Drake-Class Carrier"
+            for st in stations or [])
+    return True
+
+
+def cond_filters(cond):
+    if cond == "reinforcement":
+        return power_filters(POWER, CONTROL_STATES.split(","))
+    if cond == "undermining":
+        return power_filters(None, CONTROL_STATES.split(","))
+    return {"power_state": {"value": ["Unoccupied"]}}
 
 
 def orbitals(stations):
@@ -181,9 +238,6 @@ def main():
         recs[rec["name"]], canon[n.lower()] = rec, rec["name"]
     fixed = [canon[n.lower()] for n in names] + ([] if args.to else [END])
     coords = {n: xyz(r) for n, r in recs.items()}
-    sale = [canon[r["system"].lower()] for r in open_rows
-            if r["kind"] == "rare" and r["system"]]
-    before = [(canon[s.lower()], t) for s in args.rare_source for t in sale]
     tasks = {n: [] for n in recs}
     stations = {}
 
@@ -192,22 +246,32 @@ def main():
             stations[n] = system_stations(n)
         return stations[n]
 
-    # ---- holoscreens in undermining systems: pick one rival system
-    for r in open_rows:
-        if r["kind"] != "holo" or r["cond"] != "undermining":
-            continue
-        pick = None
-        for n in fixed:
-            if n != END and is_rival(recs[n]) and orbitals(stations_of(n)):
-                pick = n
-                break
+    sources = [canon[s.lower()] for s in args.rare_source]
+
+    # ---- condition-based assignments: one system each, on the route if
+    # one qualifies, else the cheapest detour within CORRIDOR ly
+    unplaced = []
+    cond_rows = sorted((r for r in open_rows
+                        if r["kind"] in PICKED and r["cond"]),
+                       key=lambda r: PICKED.index(r["kind"]))
+    for r in cond_rows:
+        # rare goods: not where they are bought, nor at the start (the
+        # sale must come after the purchase)
+        exclude = sources + [canon[start.lower()]] if r["kind"] == "rare"             else ()
+        on_route = [n for n in fixed if n != END and suits(
+            recs[n], r, stations_of(n), exclude)]
+        if r["kind"] == "bounty":          # low security first
+            on_route = [n for n in on_route
+                        if recs[n].get("security") == "Low"]
+        pick = on_route[0] if on_route else None
         if pick is None:
-            rivals = [p for p in POWERS if p != POWER]
             pts = [coords[n] for n in fixed if n != END]
-            cands = [c for c in fetch_corridor(pts, 25.0, power_filters(
-                None, CONTROL_STATES.split(","))) if is_rival(c) and
-                orbitals(c.get("stations"))]
-            cands = [c for c in cands if c["controlling_power"] in rivals]
+            cands = [c for c in fetch_corridor(pts, CORRIDOR,
+                                               cond_filters(r["cond"]))
+                     if suits(c, r, c.get("stations"), exclude)]
+            if r["kind"] == "bounty":       # low security first
+                low = [c for c in cands if c.get("security") == "Low"]
+                cands = low or cands
             if cands:
                 tmp = Planner(dict(coords, **{c["name"]: xyz(c)
                                               for c in cands}), jump)
@@ -216,23 +280,30 @@ def main():
                     path, c["name"])[0])
                 pick = best["name"]
                 recs[pick], coords[pick] = best, xyz(best)
+                if best.get("stations") is not None:
+                    stations[pick] = best["stations"]
                 fixed.insert(len(fixed) - 1, pick)   # before the end
                 tasks[pick] = []
+        if pick is None and r["kind"] == "bounty":   # any security
+            pick = next((n for n in fixed if n != END and suits(
+                recs[n], r, stations_of(n))), None)
         if pick is None:
-            print("  ! no rival-controlled system with an orbital station "
-                  "near the route for: %s" % r["Assignment"])
+            unplaced.append(r)
             continue
-        tasks[pick].append((r, "undermining"))
+        canon[pick.lower()] = pick
+        tasks[pick].append((r, r["cond"]))
 
     for r in open_rows:
         if r["system"] and r["kind"] in ROUTED:
             tasks[canon[r["system"].lower()]].append((r, None))
-    for s in args.rare_source:
-        tasks[canon[s.lower()]].append(({"kind": "rare-buy",
-                                         "left": sum(r["left"] for r in
-                                                     open_rows if r["kind"]
-                                                     == "rare"),
-                                         "sale": sale}, None))
+    sale = [n for n, ts in tasks.items() for r, _ in ts
+            if r["kind"] == "rare"]
+    before = [(src, t) for src in sources for t in sale]
+    for src in sources:
+        tasks[src].append(({"kind": "rare-buy",
+                            "left": sum(r["left"] for r in open_rows
+                                        if r["kind"] == "rare"),
+                            "sale": sale}, None))
 
     # ---- megaships
     mega_rows = [r for r in open_rows if r["kind"] == "megaship"]
@@ -300,8 +371,9 @@ def main():
                 rivals = [p for p in rec.get("power") or [] if p != POWER]
                 print("      - Holoscreens: %d hacks (%s%s). Recon limpets; "
                       "each hack is a fine to the station's faction" % (
-                          r["left"], card, ", rival system" if why else ""))
-                if not why:
+                          r["left"], card, ", rival system"
+                          if why == "undermining" else ""))
+                if why != "undermining":
                     print("        Aisling system: only screens hijacked by "
                           "a rival can be hacked - rivals present: %s" % (
                               ", ".join(rivals) or "NONE - none hackable"))
@@ -314,9 +386,22 @@ def main():
                           r["left"], card, " - this one is"
                           if rec.get("controlling_power") == POWER else ""))
             elif kind == "bounty":
-                print("      - Bounties: %s CR of vouchers (%s) - combat "
-                      "hull, nav beacon / RES; vouchers need not be cashed"
-                      % (format(r["left"], ","), card))
+                print("      - Bounties: %s CR of vouchers (%s, %s "
+                      "security) - combat hull, weapons-fire signals or nav "
+                      "beacon; vouchers need not be cashed" % (
+                          format(r["left"], ","), card,
+                          rec.get("security") or "?"))
+            elif kind == "kills":
+                print("      - Kill %d rival Power ships (%s) - rivals here: "
+                      "%s. Power convoy / weapons-fire signals%s" % (
+                          r["left"], card,
+                          ", ".join(rivals_present(rec)) or "?",
+                          "; every kill is a murder in a rival-held system"
+                          if is_rival(rec) else ""))
+            elif kind == "cargo":
+                print("      - Cargo recovery: %d containers (%s) - Power "
+                      "emission signals, collector limpets. %s" % (
+                          r["left"], card, r["Assignment"]))
             elif kind == "rare":
                 mk = [st for st in stations_of(n) if st.get("has_market")
                       and st.get("type") != "Drake-Class Carrier"]
@@ -342,7 +427,9 @@ def main():
         print("Recon limpets: %d hacks planned - carry at least %d" % (
             hacks, hacks + 4))
     other = [r for r in open_rows if r["kind"] not in ROUTED or
-             (r["kind"] in ROUTED and not r["system"] and not r["cond"])]
+             (not r["system"] and not r["cond"]) or
+             (r["cond"] and not r["system"] and r["kind"] not in PICKED
+              and r["kind"] != "megaship")] + unplaced
     for r in other:
         print("Not routed: %s (card %s, %s)" % (
             r["Assignment"], r["card"] or "?", r.get("System(s)") or "?"))
