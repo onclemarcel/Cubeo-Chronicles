@@ -905,12 +905,30 @@ specific week — the week's progress lives in §1.*
     68 %) — honked, plenty of emissions and convoy dispersals, no Power conflict zone. **Untup
     has left acquisition** since (Patreus was over 100 % on 2 Dec): its zones were probably the
     last fight before the flip, which would make them short-lived wherever they appear.
-  - **The honk reveals them:** in 16 of the 21 systems where they showed, the signals appeared
-    ≈10 s after the discovery scan (`FSSSignalDiscovered` `$Warzone_Powerplay_*`). Honk on
-    arrival, read the nav panel, and leave at once if none shows. Don't confuse them with
-    minor-faction war zones (plain "Zone de conflit", HIP 24542, 7 Dec).
-  - Spansh has no conflict-zone data, so plan a chain of low-security acquisition systems with
-    rivals present and honk each one.
+  - **They show up on their own, no FSS needed:** Power conflict zones are *Combat* signals,
+    not unidentified ones. At Chond, HR 4979, Lumanata and Col 285 Sector TL-Y b16-3 they reached
+    the journal (`FSSSignalDiscovered` `$Warzone_Powerplay_*`) **40–50 s after arrival** with
+    only a honk and the FSS never opened; at Scorpii Sector KC-V b2-7, 9 s after arrival with no
+    honk at all. So: arrive, wait about a minute, read the nav panel for "Zone de conflit entre
+    puissances", leave if none. Don't confuse them with minor-faction war zones (plain "Zone de
+    conflit", HIP 24542, 7 Dec).
+  - **Unidentified signal sources are different:** the journal logs their type (Power emission
+    signal, Power convoy, weapons fire, convoy dispersal…) only once each is resolved in the FSS
+    — one event every 2–3 s while the FSS is open (7 Dec: 40 signals in 160 s at ICZ DB-X c1-22).
+    Signals not resolved in the FSS never reach the journal.
+  - **Lead to test: two Powers at 30 %+.** Untup had Patreus 114 % *and* Li Yong-Rui 39 %, and
+    its zones were fought between those two rivals, Lawless Li Yong-Rui and Torval ships, no
+    Aisling. Scorpii Sector KC-V b2-7 had Aisling 86 % and Mahon 58 %, with zones on 2 visits of 3.
+    The five systems of the 7 Dec test each had a single Power past 30 %. ICZ SZ-O b6-8 (41 / 36 /
+    28 %) showed none, but only 57 s were spent there, too short to judge. This doesn't explain
+    every case: TL-Y b16-3 had zones with Winters alone at 1 %.
+  - **Tools:** `python tools/signals.py --find [--from SYSTEM] [--radius 60]` lists nearby
+    acquisition systems with two or more Powers at 30 %+, from Spansh's `power_conflict_progress`
+    (check its "updated" date: it lags the game). Spansh has no data on conflict zones themselves.
+    In flight, run `python tools/signals.py --watch` to get each signal printed as it reaches the
+    journal, with zones flagged `***`; `--system NAME` shows the last visit to a system. Otherwise,
+    plan a chain of low-security acquisition systems with rivals present and give each one a
+    minute.
 - **Pitfalls:**
   - **Every kill is a murder** for the system's authorities: 5,000 CR bounty per ship plus
     200 CR per assault (The 10th Legion, 17 Oct). You're **Wanted** in that system afterwards:
