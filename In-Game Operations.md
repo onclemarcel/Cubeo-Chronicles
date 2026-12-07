@@ -1617,7 +1617,7 @@ in the hangar museum, never to fly again.
 
 ### 6–7 December — Nine Assignments of Ten, Rank 67; Eurybia for the Blue Mafia; the Conflict-Zone Rule (journal-verified)
 
-Source: journal files of 6 Dec (21:58–22:44 UTC) and 7 Dec (07:21–16:44 UTC), Tonton Marcel's
+Source: journal files of 6 Dec (21:58–22:44 UTC) and 7 Dec (07:21–19:31 UTC), Tonton Marcel's
 report. Week of the 3 Dec tick (`Powerplay Missions.md` §1).
 
 - **6 Dec, Dart:** 20 sealed contracts from Medupe City delivered at **West Market, Karsuki
@@ -1661,6 +1661,15 @@ report. Week of the 3 Dec tick (`Powerplay Missions.md` §1).
   (16:40), assignment row 2 done, 9 of 10. Docked at **Schweickart Enterprise**, 13,802 CR of
   repairs. The rule is now settled: two Powers in conflict *and* Aisling present
   (`Powerplay Missions.md` card 4.16). Only the acquisition bounties remain (0 / 193,876 CR).
+- **Night, Nemesis, Kayimali → Eurybia** (18:29–19:14): a megaship-and-pirates hop through
+  twelve acquisition systems picked on Inara. **Only 2 megaships found**: Mandu and
+  9 G. Carinae (+900 each). CD-59 1681, Bruth and the others were empty, and no pirate showed
+  at the megaships. Brief dockings at Bobko Mines (CD-59 1681) and Brandt Reach (Hyades Sector
+  WK-E b12-4). The journals show megaships only move at the Thursday tick, so Inara's dates are
+  the weak link (card 4.9). 9 G. Carinae and V463 Carinae have Resource Extraction Sites, a
+  lead for the bounty row (card 4.5). From Eurybia, a **Blue Mafia** megaship-uplink mission at
+  the **Calhuacan** Beckett-class Researcher (Lavigny-Duval Stronghold): 737,226 CR, reputation
+  ++++, and +771 merits logged twice (19:25).
 
 **Raw material for future `Logbook.md` days:** a Courier pilot who relogs her way through ten
 screens; the Nemesis back in the Legion's system she first bled in October, convoys broken one

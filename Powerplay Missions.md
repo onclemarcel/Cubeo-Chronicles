@@ -438,6 +438,16 @@ specific week — the week's progress lives in §1.*
   security): three `$USS_Type_WeaponsFire;` drops (threat 1) near the star, one wanted ship each
   — Diamondback 71,348, Eagle 49,329, **Krait Mk II 477,392 CR**. The 357,941 CR target was met
   in **5 min** (20:51–20:56). Vouchers count when earned.
+- **Acquisition variant, a lead to test: Resource Extraction Sites.** The nav beacon and the
+  megaships of acquisition systems showed no wanted ships on 7 Dec (Mandu: five ships scanned
+  at the megaship, all clean, no pirate attack). Two acquisition systems on that route, both with
+  Aisling present, have extraction sites, the classic pirate spawn:
+  - **9 G. Carinae** (high security): 2 hazardous, 1 high, 1 low, 1 normal
+  - **V463 Carinae** (low security): 3 normal, 1 low
+
+  In the journal they show as `$MULTIPLAYER_SCENARIO14/77/78/79_TITLE;` = normal / low / high /
+  hazardous. For scale: the wanted ships at LTT 1289 paid 161–678k CR each (7 Dec), so the
+  193,876 CR row of the 3 Dec week could take one to three kills.
 - **Stats:** 2 runs · +3,200 / **+4,800** merits · last: 22 Nov, **LP 684-17** (named-system
   variant, 357,941 CR) — Nemesis, 3 kills, paid 20:56. 18 Sept, **Chinovane** (pop. 2,133, exploited) — nav
   beacon, 19:42–19:48, ~6 min.
@@ -734,6 +744,18 @@ specific week — the week's progress lives in §1.*
   - **Cubeo paid 0 merits** for two scans (1 Oct 13:40 and 13:46). Every other system paid
     468: Karsuki Ti, Lambda-1 Tucanae, Osane, Ehlanda, Fire Fade (Strongholds), Primi and
     HIP 7142 (Fortified). Cause unconfirmed (Cubeo is Aisling's capital). Skip Cubeo.
+  - **Inara's sightings go stale** (7 Dec, Nemesis, Kayimali → Eurybia): 12 acquisition systems
+    picked on Inara with megaships "seen under 4 days ago". **Only 2 had one**: Mandu (Naphtha-class
+    Tanker) and 9 G. Carinae (Alcatraz-class Reformatory). Inara listed megaships in CD-59 1681
+    and Bruth, among others; the journal shows none there. The journals of 296 megaships show they
+    **move only at the Thursday tick**: none changed system within a week, and about 40 % moved
+    from one week to the next (36 of 89). So a real sighting after the tick holds until the next
+    one. Inara's date doesn't show that the megaship itself was seen there after the tick, so
+    keep only sightings dated after the last Thursday.
+  - **Quick check on arrival:** megaships are logged on their own **5–10 s after arrival**, with
+    no honk and no FSS (like stations). If the nav panel shows none after 10 s, jump on.
+    `python tools/signals.py --watch` marks them `M`, and `--system NAME` lists them for a past
+    visit.
 - **Acquisition variant (week of 26 Nov):** megaships in unoccupied **acquisition** systems pay
   **900 per scan** (not 468) and +4,400 for 10. Found 30 Nov – 2 Dec: Tacahuti (A 5, A 9),
   Eingasan B 5, Bulkabil (A 2, A 3 c), LTT 518 3, Ferenchia A 1, LTT 8758 1 d, Tawilo 8,

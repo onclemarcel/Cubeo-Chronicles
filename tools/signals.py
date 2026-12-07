@@ -19,6 +19,8 @@ What reaches the journal (card 4.16 of Powerplay Missions.md):
     40-50 s after arrival, no FSS needed.
   * Only systems where Aisling Duval is present count: in Tricor (7 Dec,
     Aisling absent) the zones' kills and scans earned nothing.
+  * Megaships reach the journal on their own, 5-10 s after arrival. They
+    only move at the weekly Thursday tick (about 40 % of them each week).
   * Unidentified signal sources only get their type (Power emission,
     Power convoy, weapons fire...) once resolved in the FSS, one by one.
     A signal not resolved in the FSS is not in the journal.
@@ -70,6 +72,8 @@ def kind_of(e):
     if name.startswith("$Warzone") or e.get("SignalType") == "Combat":
         return "conflict zone (minor factions)", \
             e.get("SignalName_Localised") or name
+    if e.get("SignalType") == "Megaship":
+        return "megaships (scan the datalink)", name
     if e.get("SignalType") == "USS" or name.startswith("$USS"):
         raw = name.split(":")[0].strip("$; ").replace("USS_", "") or "MissionTarget"
         return "unidentified (resolved in FSS)", "%s|%s" % (
@@ -105,15 +109,42 @@ class Visit:
         return None
 
 
+class Feed:
+    """Journal events -> visits. The game sometimes writes the arrival
+    system's signals in the same second as FSDJump but just before it, so
+    signals are matched to systems by SystemAddress, not by line order."""
+
+    def __init__(self):
+        self.cur, self.early = None, []
+
+    def push(self, e):
+        """Returns ("visit", Visit) or ("signal", (event, kind)) or None."""
+        ev = e.get("event")
+        if ev in ("FSDJump", "Location", "CarrierJump"):
+            self.cur = Visit(e)
+            early, self.early = self.early, []
+            for x in early:
+                if x.get("SystemAddress") == e.get("SystemAddress"):
+                    self.cur.add(x)
+            return "visit", self.cur
+        if ev == "FSSSignalDiscovered" and self.cur and                 e.get("SystemAddress") not in (None,
+                                               self.cur.jump.get("SystemAddress")):
+            self.early.append(e)        # belongs to the system being entered
+            return None
+        if self.cur:
+            got = self.cur.add(e)
+            if got:
+                return "signal", got
+        return None
+
+
 def visits(folder, system=None):
     """Visits in journal order; with system, only that system's."""
-    cur, out = None, []
+    feed, out = Feed(), []
     for e in events(folder):
-        if e.get("event") in ("FSDJump", "Location", "CarrierJump"):
-            cur = Visit(e)
-            out.append(cur)
-        elif cur:
-            cur.add(e)
+        got = feed.push(e)
+        if got and got[0] == "visit":
+            out.append(got[1])
     if system:
         out = [v for v in out if v.system.lower() == system.lower()]
     return out
@@ -154,7 +185,7 @@ def show(v, now=None):
     if not groups:
         print("  No signal logged yet.")
     for g in ("POWER CONFLICT ZONE", "conflict zone (minor factions)",
-              "unidentified (resolved in FSS)"):
+              "megaships (scan the datalink)", "unidentified (resolved in FSS)"):
         if g not in groups:
             continue
         print("  %s:" % g)
@@ -176,9 +207,11 @@ def show(v, now=None):
 
 def watch(folder):
     last_file, pos, cur = None, 0, None
+    feed = Feed()
     hist = visits(folder)
     if hist:
         cur = hist[-1]
+        feed.cur = cur
         show(cur)
     print("\nWatching the journal (Ctrl+C to stop)...")
     while True:
@@ -198,21 +231,23 @@ def watch(folder):
                 e = json.loads(line)
             except ValueError:
                 continue
-            if e.get("event") in ("FSDJump", "Location", "CarrierJump"):
-                cur = Visit(e)
+            got = feed.push(e)
+            if not got:
+                continue
+            if got[0] == "visit":
+                cur = got[1]
                 print()
                 head(cur)
-            elif cur:
-                got = cur.add(e)
-                if got:
-                    ev, (g, label) = got
-                    raw, _, loc = label.partition("|")
-                    mark = "*** " if g == "POWER CONFLICT ZONE" else \
-                        ("  > " if raw in HOT else "    ")
-                    print("%s%s  %s%s" % (mark, e["timestamp"][11:19],
-                                         loc or label,
-                                         "  <- " + HOT[raw] if raw in HOT
-                                         else ""))
+                for ev, g, label in cur.signals:   # logged just before the jump
+                    print("    %s  %s" % (ev["timestamp"][11:19], label.split("|")[-1]))
+            else:
+                ev, (g, label) = got[1]
+                raw, _, loc = label.partition("|")
+                mark = "*** " if g == "POWER CONFLICT ZONE" else \
+                    "  M " if g.startswith("megaships") else \
+                    "  > " if raw in HOT else "    "
+                print("%s%s  %s%s" % (mark, e["timestamp"][11:19], loc or label,
+                                     "  <- " + HOT[raw] if raw in HOT else ""))
         time.sleep(3)
 
 
@@ -258,7 +293,7 @@ def find(start, radius, minimum, count):
 
 def main():
     if not sys.stdout.isatty() and hasattr(sys.stdout, "reconfigure"):
-        sys.stdout.reconfigure(encoding="utf-8")   # Git Bash, pipes
+        sys.stdout.reconfigure(encoding="utf-8", line_buffering=True)  # Git Bash
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     ap.add_argument("--system", help="show the last visit to this system")
     ap.add_argument("--watch", action="store_true",
