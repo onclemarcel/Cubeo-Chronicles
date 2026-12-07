@@ -19,7 +19,7 @@
 |---|---|
 | Power | Aisling Duval — pledged |
 | Rank | **67** (`PowerplayRank`, 7 Dec 2026 12:18 UTC) |
-| Merits | **517,886** (`PowerplayMerits`, 7 Dec 2026 14:21 UTC) |
+| Merits | **524,410** (`PowerplayMerits`, 7 Dec 2026 16:40 UTC) |
 | Target | ✔ **Rank 34 reached 7 Nov 2026 11:37** (≈247,000 merits) — Prismatic Shields unlocked for Phase 4 (§5.4). No next rank target set yet |
 
 ---
@@ -39,7 +39,7 @@ assignments (vouchers only need to be *earned*, not cashed). **8 of 10 done by 7
 | # | Assignment | Card | System(s) | Status | Merits |
 |---|---|---|---|---|---|
 | 1 | Earn bounties in **acquisition** systems (*Obtenez des primes dans des systèmes Acquisition*) — vouchers earned, cashing not needed | 4.5 | Shui Wei Sector VT-R b4-1 | 0 / 193,876 CR | 4,800 |
-| 2 | Kill rival Power members in **acquisition** systems (*Tuer des membres d'une puissance rivale dans des systèmes en proie à une acquisition*) — 1 so far: a Lavigny-Duval Eagle at a Power emission signal, Col 285 Sector HR-S b18-4 (7 Dec 14:21). Twenty acquisition systems honked on 7 Dec, no Power conflict zone anywhere (card 4.13) | 4.13 | Shui Wei Sector VT-R b4-1 | 1 / 9 | 4,800 |
+| 2 | Kill rival Power members in **acquisition** systems (*Tuer des membres d'une puissance rivale dans des systèmes en proie à une acquisition*) — a Lavigny-Duval Eagle at a Power emission signal, Col 285 Sector HR-S b18-4 (7 Dec 14:21), after twenty acquisition systems without a Power conflict zone; then **Kayimali**, found with `signals.py --find` (Aisling present, Winters 245 %, Lavigny-Duval 47 %, Grom 32 %): 8 Lawless Winters ships in a Power conflict zone, paid 7 Dec 16:40. Tricor before it had zones but no Aisling, and its kills counted for nothing (card 4.16) | 4.13 / 4.16 | Kayimali | ✔ 9 / 9 | 4,800 |
 | 3 | Transport power goods to **reinforcement** systems — 12 *Contrats sous scellés d'Aisling*, collected in an Aisling Stronghold, delivered to a contact in a reinforcement system — 20 contracts collected at Medupe City, delivered at **West Market, Karsuki Ti** (Stronghold counts as reinforcement), paid 6 Dec 22:06 | 4.10 | Karsuki Ti | ✔ | 2,000 |
 | 4 | Scan megaships in **reinforcement** systems — player megaships don't count — HIP 5623, Pira, Luphis (6 Dec), HIP 12766, CD-72 190, Rauraci, LTT 1289 ×3, Pangilagara, Mirolunts (7 Dec), paid 7 Dec 12:18 | 4.9 | reinforcement | ✔ 11 / 11 | 2,400 |
 | 5 | Sell rare goods in **reinforcement** systems — bought and sold in different systems — 9 Locusts from West Market sold at **Veles Veil, Col 285 Sector XJ-O b20-4**, paid 6 Dec 22:11 | 4.1 | Col 285 Sector XJ-O b20-4 | ✔ | 2,000 |
@@ -888,47 +888,9 @@ specific week — the week's progress lives in §1.*
         are active, but in Solo only their effect (the undermining) is visible, not their
         ships. Skip it (§2) — or, if a rival Power is listed, look for its ships at the
         signals above.
-- **Acquisition systems: Power conflict zones are the only reliable source** (journal study,
-  7 Dec). Untup (2 Dec) gave 11 kills in 15 min — not at the nav beacon (clean ships there) but
-  in **"Power conflict zone [medium intensity]"** signals at Untup A 4, full of *Lawless*
-  Li Yong-Rui and Torval ships (legal kills, no bounties). Elsewhere, rival ships in acquisition
-  systems are strays at Power emission signals (1 kill in ≈2 h, 7 Dec).
-  - **They are rare:** Power conflict zones showed in **6 of 261** acquisition systems visited
-    since September (Scorpii Sector HW-W b1-7, WZ-P a5-1, KC-V b2-7, HM-V b2-2 in mid-September;
-    Col 285 Sector TL-Y b16-3, 8 Oct; Untup, 2 Dec), and in 15 controlled systems.
-  - **No predictor found in the journal:** neither the number of Powers present nor
-    `PowerplayConflictProgress` separates them (Untup: Patreus 114 %, Li Yong-Rui 39 %; TL-Y
-    b16-3: only Winters at 1 %; QS-T b3-5 with Lavigny-Duval at 57 % had none on 7 Dec).
-    **A rival far ahead doesn't help either** (Tonton Marcel's test, 7 Dec afternoon, Marco Polo):
-    ICZ DB-X c1-22 (Li Yong-Rui 75 %), CPD-52 12154 (Patreus 47 %), Ceti Sector EW-V b2-4
-    (Antal 55 %), Menkalinan (six Powers, Archer 61 %), Puppis Sector BA-A d67 (Li Yong-Rui
-    68 %) — honked, plenty of emissions and convoy dispersals, no Power conflict zone. **Untup
-    has left acquisition** since (Patreus was over 100 % on 2 Dec): its zones were probably the
-    last fight before the flip, which would make them short-lived wherever they appear.
-  - **They show up on their own, no FSS needed:** Power conflict zones are *Combat* signals,
-    not unidentified ones. At Chond, HR 4979, Lumanata and Col 285 Sector TL-Y b16-3 they reached
-    the journal (`FSSSignalDiscovered` `$Warzone_Powerplay_*`) **40–50 s after arrival** with
-    only a honk and the FSS never opened; at Scorpii Sector KC-V b2-7, 9 s after arrival with no
-    honk at all. So: arrive, wait about a minute, read the nav panel for "Zone de conflit entre
-    puissances", leave if none. Don't confuse them with minor-faction war zones (plain "Zone de
-    conflit", HIP 24542, 7 Dec).
-  - **Unidentified signal sources are different:** the journal logs their type (Power emission
-    signal, Power convoy, weapons fire, convoy dispersal…) only once each is resolved in the FSS
-    — one event every 2–3 s while the FSS is open (7 Dec: 40 signals in 160 s at ICZ DB-X c1-22).
-    Signals not resolved in the FSS never reach the journal.
-  - **Lead to test: two Powers at 30 %+.** Untup had Patreus 114 % *and* Li Yong-Rui 39 %, and
-    its zones were fought between those two rivals, Lawless Li Yong-Rui and Torval ships, no
-    Aisling. Scorpii Sector KC-V b2-7 had Aisling 86 % and Mahon 58 %, with zones on 2 visits of 3.
-    The five systems of the 7 Dec test each had a single Power past 30 %. ICZ SZ-O b6-8 (41 / 36 /
-    28 %) showed none, but only 57 s were spent there, too short to judge. This doesn't explain
-    every case: TL-Y b16-3 had zones with Winters alone at 1 %.
-  - **Tools:** `python tools/signals.py --find [--from SYSTEM] [--radius 60]` lists nearby
-    acquisition systems with two or more Powers at 30 %+, from Spansh's `power_conflict_progress`
-    (check its "updated" date: it lags the game). Spansh has no data on conflict zones themselves.
-    In flight, run `python tools/signals.py --watch` to get each signal printed as it reaches the
-    journal, with zones flagged `***`; `--system NAME` shows the last visit to a system. Otherwise,
-    plan a chain of low-security acquisition systems with rivals present and give each one a
-    minute.
+- **Acquisition systems: fight in Power conflict zones, see card 4.16.** Elsewhere in
+  acquisition systems, rival ships are strays at Power emission signals (1 kill in ≈2 h, 7 Dec).
+  In the zones the rival ships are *Lawless*: legal kills, no murders and no bounties.
 - **Pitfalls:**
   - **Every kill is a murder** for the system's authorities: 5,000 CR bounty per ship plus
     200 CR per assault (The 10th Legion, 17 Oct). You're **Wanted** in that system afterwards:
@@ -943,7 +905,9 @@ specific week — the week's progress lives in §1.*
   were **Wanted** (Nakato Kaine, Winters, Mahon): **legal kills with bounties**, no murders — the
   opposite of a rival-held system. 89–134 merits per kill, **+3,200** after ≈10 kills
   (20:21–20:51, 30 min). The bounties were paid at Gooch Survey.
-- **Stats:** 4 assignments · last: 2 Dec, **Untup** (acquisition, unoccupied) — Nemesis, nav beacon
+- **Stats:** 5 assignments · last: 7 Dec, **Kayimali** (acquisition, high security) — Nemesis,
+  one Power conflict zone, 8 Lawless Winters ships in 8 min (172–345 merits each), +4,800 at
+  16:40, 13,802 CR of repairs (card 4.16). 2 Dec, **Untup** (acquisition, unoccupied) — Nemesis, nav beacon
   scan, then 11 rival ships in 15 min (172–302 merits each), +4,800 at 12:04, no hull damage.
   20–21 Nov, **HR 5632** (Aisling Fortified, six Powers
   present) — Nemesis in Power emission drops and convoy distress signals: 8 rival ships, all
@@ -1040,3 +1004,57 @@ specific week — the week's progress lives in §1.*
   assignment many times over.
 - **Stats:** 1 assignment · **+5,600 merits** · 9 Nov 08:40, two Stratum Tectonicas from
   **HIP 12013 B 5 and B 6** sold at Medupe City (38.0M CR) — Rank 39.
+
+### 4.16 Power conflict zones (acquisition systems)
+
+*Where rival Power ships gather in numbers: the place to do the "kill rival Power members in
+acquisition systems" assignment (card 4.13), and likely the acquisition bounty row too (card 4.5)
+when wanted ships are about. Rule found on 7 Dec 2026 after ≈3 h of empty systems.*
+
+- **The rule:** a Power conflict zone counts for Aisling only in an **acquisition** system
+  (journal `PowerplayState` "Unoccupied"; the galaxy map shows crossed swords over a white disc)
+  where:
+  1. **two or more Powers are past ≈30 % conflict progress**: they're the ones fighting, and
+  2. **Aisling is present**, i.e. in the system's Power list. Any progress will do, even 0 %.
+- **Evidence:**
+
+  | System | Date | Powers past 30 % | Aisling | Zones | Result |
+  |---|---|---|---|---|---|
+  | Untup | 2 Dec | Patreus 114 %, Li Yong-Rui 39 % | 21 % | 11 | 11 kills, Li Yong-Rui and Torval ships, +4,800 |
+  | Tricor | 7 Dec | Lavigny-Duval 218 %, Winters 58 %, Li Yong-Rui 53 %, Patreus 36 % | **absent** | 11 | Winters kills, **0 merits** |
+  | Kayimali | 7 Dec | Winters 245 %, Lavigny-Duval 47 %, Grom 32 % | 0 % | yes | 8 Winters kills in 8 min, +4,800 |
+  | 5 systems, Marco Polo | 7 Dec | a single Power each (55–75 %) | absent | none | — |
+  | 20 Shui Wei systems | 7 Dec | Lavigny-Duval alone, or nobody | present | none | — |
+
+  In all three systems with zones, one rival was past 100 %, so its takeover was close; the zones
+  are probably the last fight before the system flips, and short-lived. Untup left acquisition
+  within days. In September, zones were also logged in Scorpii Sector HW-W b1-7, WZ-P a5-1,
+  HM-V b2-2 and KC-V b2-7, and on 8 Oct in Col 285 Sector TL-Y b16-3, some with a single Power
+  past 30 %. None of those was entered, so whether they counted is unknown.
+- **Finding them:** `python tools/signals.py --find [--from SYSTEM] [--radius 60] [--min 0.3]`
+  lists acquisition systems near you with Aisling present and two Powers past the threshold,
+  from Spansh's `power` list and `power_conflict_progress` (check its "updated" date, as it lags
+  the game). On 7 Dec it found Kayimali, 37 ly from Tricor. Nothing within 80 ly of Cubeo matched
+  at 25 %: look in other Powers' borderlands, where Aisling has a toehold. Before dropping in,
+  check the system map's Power list for Aisling.
+- **On arrival:** zones are *Combat* signals, "Zone de conflit entre puissances" in the nav panel.
+  They reach the journal on their own **7–50 s after arrival** (Tricor and Kayimali 7 s, Untup and
+  others 40–50 s). No honk or FSS needed. Give each system a minute, then leave if none.
+  `python tools/signals.py --watch` prints them live, flagged `***`.
+  - Don't confuse them with minor-faction war zones ("Zone de conflit", no "entre puissances"):
+    those earn combat bonds, not merits (§3).
+  - Unidentified signal sources are a different thing: their type (Power emission, convoy,
+    weapons fire…) reaches the journal only once each is resolved in the FSS, one every 2–3 s.
+- **In the zone:** the rival ships are **Lawless**, so you can kill them anywhere, high security
+  included (Kayimali), with no murder and no bounty. 172–345 merits per kill, +4,800 for the
+  assignment. Pick targets carefully: the zone is a free-for-all between the rivals, and you're
+  everyone's enemy (13,802 CR of repairs at Kayimali, Nemesis).
+- **Pitfalls:**
+  - **No Aisling, no credit** (Tricor): the kills went into the void, with nothing in the journal
+    to show it.
+  - Spansh's progress can be a day old. Untup had already left acquisition when the 7 Dec tests
+    began.
+  - Ship scans in the zone earned no merits at Tricor or at Kayimali. The 14-merit events at Untup
+    came from something else.
+- **Stats:** 2 assignments · 7 Dec, **Kayimali** (Nemesis): 8 Winters kills 16:32–16:40, +4,800 ·
+  2 Dec, **Untup** (Nemesis): 11 kills in 15 min, +4,800.

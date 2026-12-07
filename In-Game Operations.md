@@ -30,7 +30,7 @@
 | Exobiologist rank | **Directionless** — 20 % toward the next rank (2 Dec 21:40) |
 | Mercenary rank | **Mostly Defenceless** (since 29 Sept 2026) |
 | Imperial Navy rank | **Duke** (24 Nov 2026, 22:29 UTC — Prismatic Imperium courier mission, §4) — **27 %** toward Prince (7 Dec 13:39; 21 % on 2 Dec 21:40; 7 % on 28 Nov — ≈28M of donations 28 Nov–2 Dec, §4). Marquis on 9 Nov |
-| Power | Aisling Duval — pledged, **Rank 67 / 517,886 merits** (7 Dec 2026, 14:21 UTC) — 64 on 6 Dec, 65–67 on 7 Dec; rank 51 on 18 Nov, 52 on 20 Nov, 53 on 21 Nov, 54–56 on 22 Nov, 57 on 28 Nov, 58–59 on 29 Nov, 60 on 30 Nov, 61–63 on 2 Dec |
+| Power | Aisling Duval — pledged, **Rank 67 / 524,410 merits** (7 Dec 2026, 16:40 UTC) — 64 on 6 Dec, 65–67 on 7 Dec; rank 51 on 18 Nov, 52 on 20 Nov, 53 on 21 Nov, 54–56 on 22 Nov, 57 on 28 Nov, 58–59 on 29 Nov, 60 on 30 Nov, 61–63 on 2 Dec |
 | Home port | Cubeo — Medupe City |
 | Treasury | **≈4,925,200,000 CR** (2 Dec 2026, 21:40 UTC `LoadGame` 4,925.4M, then a 0.18M ship transfer; ≈472M less than 28 Nov — the Cornucopia, ≈441M hull and outfitting, §4; ≈28M of donations; ≈5.7M of ship transfers). 28 Nov: ≈5,396,900,000 CR (14:39 UTC `LoadGame`; ≈12M less than 22 Nov — ≈21M of donations 24–28 Nov, the Artemis G2 raise, mission pay back in). 22 Nov: ≈5,409,000,000 CR (22:44 UTC `LoadGame`; ≈63M spent since 19 Nov — donations, transfers, suit grades). 19 Nov: 5,471.9M, +268M since 18 Nov, most likely the CG 866 reward. CG rewards: 859 (170M), 860 (220M), 861 (200M), 862 (310M), 863 (140M), 864 (250M), 865 (220M) — `Community Goals.md` |
 | Game mode | Solo |
@@ -1615,9 +1615,9 @@ September. And the evening back home at Medupe City: a tea in the concourse, thi
 old Type-9 — the Brick, ugly and faithful, that carried the CGs of her first autumn back — left
 in the hangar museum, never to fly again.
 
-### 6–7 December — Eight Assignments of Ten, Rank 67; Off to Eurybia for the Blue Mafia (journal-verified)
+### 6–7 December — Nine Assignments of Ten, Rank 67; Eurybia for the Blue Mafia; the Conflict-Zone Rule (journal-verified)
 
-Source: journal files of 6 Dec (21:58–22:44 UTC) and 7 Dec (07:21–15:35 UTC), Tonton Marcel's
+Source: journal files of 6 Dec (21:58–22:44 UTC) and 7 Dec (07:21–16:44 UTC), Tonton Marcel's
 report. Week of the 3 Dec tick (`Powerplay Missions.md` §1).
 
 - **6 Dec, Dart:** 20 sealed contracts from Medupe City delivered at **West Market, Karsuki
@@ -1640,7 +1640,7 @@ report. Week of the 3 Dec tick (`Powerplay Missions.md` §1).
   zone anywhere, one Lavigny-Duval Eagle killed at a Power emission signal in Col 285 Sector
   HR-S b18-4 (1/9). The Marco Polo transferred home from ICZ KR-V b2-1. Weapons-fire signals
   showing in **Shui Wei Sector UY-R b4-2** at 14:46. Lesson in card 4.13.
-- Merits 481,440 → **517,886** since the tick; treasury ≈4,926M CR (7 Dec `LoadGame`).
+- Merits 481,440 → **524,410** since the tick (16:40); treasury ≈4,926M CR (7 Dec `LoadGame`).
 
 - **Afternoon, Marco Polo** (swapped at L'heritage De Pierre, ICZ KR-V b2-1, after two
   donations to Rajito Crimson Legal Network): a long hop through other Powers' acquisition
@@ -1653,6 +1653,14 @@ report. Week of the 3 Dec tick (`Powerplay Missions.md` §1).
   the **Cornucopia** (4.88M, from Cubeo) called in for a few days of Blue Mafia missions —
   trade, on foot, bounties, megaships (`Engineers & Materials.md`). Note: Eurybia is anarchy,
   so kills there earn no bounty vouchers; take the faction's bounty *missions* instead.
+- **Evening, Nemesis from Eurybia:** in a disputed system, **Tricor** (Lavigny-Duval 218 %,
+  Winters, Li Yong-Rui, Patreus past 30 %), 11 Power conflict zones logged 7 s after arrival,
+  full of Lawless Winters ships. The kills earned **nothing**, because Aisling isn't present
+  there. Then **Kayimali** (high security; Winters 245 %, Lavigny-Duval 47 %, Grom 32 %, Aisling
+  present at 0 %), found with `tools/signals.py --find`: **8 Winters ships in 8 min** → **+4,800**
+  (16:40), assignment row 2 done, 9 of 10. Docked at **Schweickart Enterprise**, 13,802 CR of
+  repairs. The rule is now settled: two Powers in conflict *and* Aisling present
+  (`Powerplay Missions.md` card 4.16). Only the acquisition bounties remain (0 / 193,876 CR).
 
 **Raw material for future `Logbook.md` days:** a Courier pilot who relogs her way through ten
 screens; the Nemesis back in the Legion's system she first bled in October, convoys broken one
@@ -2084,7 +2092,7 @@ Moved to `Shipyard.md` §3 (25 Sept 2026). Annex labels A1–A5 and B1–B9 are 
 | Coriolis / EDSY | Builds before purchase |
 | `tools/travel_stats.py` | Jump metrics per ship from the journal: jumps, ly, average / best jump, jump cadence, ly per hour of route time, scooping, neutron boosts (`--since`, `--routes`) |
 | `tools/pp_week.py` | One route for the week's Powerplay assignments, read from `Powerplay Missions.md` §1: named systems with their tasks and stations, a rival system for undermining work, megaships still to scan, rare-goods source before the sale (`--rare-source`, `--to`, `--jump`). Built 22 Nov 2026 |
-| `tools/signals.py` | Signals the journal logged in a system: Power conflict zones first, then minor-faction war zones, then unidentified sources resolved in the FSS, grouped by type with factions; `--watch` prints them live, `--system NAME` shows the last visit, `--find` lists acquisition systems with two Powers at 30 %+ (Spansh). Built 7 Dec 2026 |
+| `tools/signals.py` | Signals the journal logged in a system: Power conflict zones first, then minor-faction war zones, then unidentified sources resolved in the FSS, grouped by type with factions; `--watch` prints them live, `--system NAME` shows the last visit, `--find` lists acquisition systems where Aisling is present and two Powers are at 30 %+ (Spansh). Built 7 Dec 2026 |
 | `tools/waypoint_route.py` | Route through N systems meeting criteria (megaships to scan, station type, power state), optional via/destination; megaships from a pasted Inara search (`tools/inara_megaships.txt`) and the journals. Built 22 Nov 2026 |
 | `tools/settlement_finder.py` | Systems richest in Odyssey settlements of given economies (default Military, Extraction, Industrial, High Tech) around a system, factions at war left out; pad signatures per economy to match against the Odyssey Map Guide layouts (layouts from `tools/data/odyssey_layouts.json`, `--layout "Ext 4"`; `--radius`, `--min`, `--pads`, `--max-gravity`, `--details`). Built 24 Nov 2026 |
 | `tools/material_finder.py` | Where to farm one or more on-foot items (goods or data): Inara item list (`tools/data/odyssey_items.tsv`: type, blueprints using it, buildings where it drops) × the 28 Odyssey Site Maps layouts (`tools/data/odyssey_layouts.json`: buildings, data ports per building, pads) × nearby Spansh settlements (layout guessed from economy + pads), factions at war left out; score weighted by your own loot per settlement economy (journals via `../elite-loot/loot_stats.py`, `--no-history` to ignore), French item names accepted. `--info` = item card and best layouts, offline; `--locker` = ShipLocker split into sell (no blueprint) / keep; `--survey SYSTEMS` = a system's settlements with pads and possible layouts; `aim` column = in-game size marker (−/+/++) to look for (`On-Foot.md` §5.0); `--pad`, `--radius`, `--max-gravity`. Layout table rebuilt by `tools/build_layouts.py` from a clone of the maps repo. Pads from a Spansh census, `?` = to confirm in play. Built 24 Nov 2026 |

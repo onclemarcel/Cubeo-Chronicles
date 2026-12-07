@@ -14,14 +14,16 @@ Three modes:
                                            two or more Powers are past the
                                            conflict threshold (Spansh)
 
-What reaches the journal (card 4.13 of Powerplay Missions.md):
+What reaches the journal (card 4.16 of Powerplay Missions.md):
   * Power conflict zones are Combat signals: they appear on their own,
     40-50 s after arrival, no FSS needed.
+  * Only systems where Aisling Duval is present count: in Tricor (7 Dec,
+    Aisling absent) the zones' kills and scans earned nothing.
   * Unidentified signal sources only get their type (Power emission,
     Power convoy, weapons fire...) once resolved in the FSS, one by one.
     A signal not resolved in the FSS is not in the journal.
 
---find options: --from SYSTEM (default: current), --radius LY (default 60),
+--find keeps only systems where Aisling Duval is present. Options: --from SYSTEM (default: current), --radius LY (default 60),
 --min 0.3 (conflict progress threshold, 30 %), --count 2 (Powers past it).
 Spansh's figures lag the game: check its "updated" date.
 """
@@ -226,6 +228,10 @@ def find(start, radius, minimum, count):
         over = [c for c in cp if c["progress"] >= minimum]
         if len(over) < count or not (s.get("population") or 0):
             continue
+        # Aisling must be present, or nothing there counts for her
+        # (Tricor, 7 Dec: zones full of Winters ships, not one merit)
+        if POWER not in (s.get("power") or []) and                 POWER not in [c["power"] for c in cp]:
+            continue
         rivals = [c for c in over if c["power"] != POWER]
         upd = s.get("updated_at") or ""
         try:
@@ -235,8 +241,9 @@ def find(start, radius, minimum, count):
             age = None
         rows.append((dist(centre, xyz(s)), s, cp, rivals, age))
     rows.sort(key=lambda r: r[0])
-    print("Acquisition systems within %d ly of %s with %d+ Powers at %d %%+ "
-          "(Spansh):" % (radius, start, count, round(minimum * 100)))
+    print("Acquisition systems within %d ly of %s with %s present and %d+ "
+          "Powers at %d %%+ (Spansh):" % (radius, start, POWER, count,
+                                         round(minimum * 100)))
     if not rows:
         print("  none - try a larger --radius or a lower --min")
     for d, s, cp, rivals, age in rows:
@@ -246,7 +253,7 @@ def find(start, radius, minimum, count):
                       for c in cp if c["progress"] >= 0.05),
             "" if age is None else "  (updated %d d ago)" % age))
     print("\nOn arrival, wait about a minute and read the nav panel for "
-          "\"Zone de conflit entre puissances\" (card 4.13).")
+          "\"Zone de conflit entre puissances\" (card 4.16).")
 
 
 def main():
