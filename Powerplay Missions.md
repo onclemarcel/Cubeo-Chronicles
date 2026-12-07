@@ -18,8 +18,8 @@
 | | |
 |---|---|
 | Power | Aisling Duval — pledged |
-| Rank | **63** (`PowerplayRank`, 2 Dec 2026 16:03 UTC; unchanged at the 3 Dec tick) |
-| Merits | **481,440** (`PowerplayMerits`, 2 Dec 2026 16:03 UTC) |
+| Rank | **67** (`PowerplayRank`, 7 Dec 2026 12:18 UTC) |
+| Merits | **517,886** (`PowerplayMerits`, 7 Dec 2026 14:21 UTC) |
 | Target | ✔ **Rank 34 reached 7 Nov 2026 11:37** (≈247,000 merits) — Prismatic Shields unlocked for Phase 4 (§5.4). No next rank target set yet |
 
 ---
@@ -31,22 +31,23 @@ Stats line (§4).* The 26 Nov week (**10 of 10**, Rank 63) is in the cards' Stat
 
 *Read 3 Dec 16:54 UTC from the Powerplay screen (10 screenshots, Medupe City), **6 d 14 h left**
 (ends Thu 10 Dec ≈07:00 UTC). Ten assignments, **32,000 bonus merits** in all; two bounty
-assignments (vouchers only need to be *earned*, not cashed). Plan the open ones:
+assignments (vouchers only need to be *earned*, not cashed). **8 of 10 done by 7 Dec 12:24**
+(+36,446 merits since the tick, Rank 63 → 67); left: the two acquisition rows (1, 2). Plan the open ones:
 `python tools/pp_week.py` (**Card** = kind of work, **System(s)** = a system or
 `reinforcement` / `undermining` / `acquisition`, **Status** = `done / target`).*
 
 | # | Assignment | Card | System(s) | Status | Merits |
 |---|---|---|---|---|---|
 | 1 | Earn bounties in **acquisition** systems (*Obtenez des primes dans des systèmes Acquisition*) — vouchers earned, cashing not needed | 4.5 | Shui Wei Sector VT-R b4-1 | 0 / 193,876 CR | 4,800 |
-| 2 | Kill rival Power members in **acquisition** systems (*Tuer des membres d'une puissance rivale dans des systèmes en proie à une acquisition*) | 4.13 | Shui Wei Sector VT-R b4-1 | 0 / 9 | 4,800 |
-| 3 | Transport power goods to **reinforcement** systems — 12 *Contrats sous scellés d'Aisling*, collected in an Aisling Stronghold, delivered to a contact in a reinforcement system | 4.10 | Reddis | 0 / 12 | 2,000 |
-| 4 | Scan megaships in **reinforcement** systems — player megaships don't count | 4.9 | reinforcement | 0 / 11 | 2,400 |
-| 5 | Sell rare goods in **reinforcement** systems — bought and sold in different systems | 4.1 | Reddis | 0 / 9 | 2,000 |
-| 6 | Earn bounties in **reinforcement** systems (*…systèmes Reinforcement*) — vouchers earned, cashing not needed | 4.5 | Shui Wei Sector TY-R b4-6 | 0 / 259,283 CR | 3,200 |
-| 7 | Scan ships and wakes in **Col 285 Sector XJ-O b20-4** — 11 scans (ships, low- and high-energy wakes; an FSD wake scanner is needed for high-energy wakes), data handed in to any system friendly to Aisling | 4.2 | Col 285 Sector XJ-O b20-4 | 0 / 11 | 2,000 |
-| 8 | Hack holoscreens in the ports of **reinforcement** systems — 9, recon limpets | 4.7 | Shui Wei Sector TY-R b4-6 | 0 / 9 | 2,400 |
-| 9 | Kill rival Power members in **Shui Wei Sector VT-R b4-5** — ships or people | 4.13 | Shui Wei Sector VT-R b4-5 | 0 / 8 | 4,800 |
-| 10 | Recover cargo in **Shui Wei Sector VT-R b4-5** — 10 research-operation containers (black boxes, personal effects, wreckage), delivered to **HIP 12766** (the screen shows 0 / 0) | 4.4 | Shui Wei Sector VT-R b4-5 | 0 / 10 | 3,600 |
+| 2 | Kill rival Power members in **acquisition** systems (*Tuer des membres d'une puissance rivale dans des systèmes en proie à une acquisition*) — 1 so far: a Lavigny-Duval Eagle at a Power emission signal, Col 285 Sector HR-S b18-4 (7 Dec 14:21). Twenty acquisition systems honked on 7 Dec, no Power conflict zone anywhere (card 4.13) | 4.13 | Shui Wei Sector VT-R b4-1 | 1 / 9 | 4,800 |
+| 3 | Transport power goods to **reinforcement** systems — 12 *Contrats sous scellés d'Aisling*, collected in an Aisling Stronghold, delivered to a contact in a reinforcement system — 20 contracts collected at Medupe City, delivered at **West Market, Karsuki Ti** (Stronghold counts as reinforcement), paid 6 Dec 22:06 | 4.10 | Karsuki Ti | ✔ | 2,000 |
+| 4 | Scan megaships in **reinforcement** systems — player megaships don't count — HIP 5623, Pira, Luphis (6 Dec), HIP 12766, CD-72 190, Rauraci, LTT 1289 ×3, Pangilagara, Mirolunts (7 Dec), paid 7 Dec 12:18 | 4.9 | reinforcement | ✔ 11 / 11 | 2,400 |
+| 5 | Sell rare goods in **reinforcement** systems — bought and sold in different systems — 9 Locusts from West Market sold at **Veles Veil, Col 285 Sector XJ-O b20-4**, paid 6 Dec 22:11 | 4.1 | Col 285 Sector XJ-O b20-4 | ✔ | 2,000 |
+| 6 | Earn bounties in **reinforcement** systems (*…systèmes Reinforcement*) — vouchers earned, cashing not needed — done at **LTT 1289** (Stronghold) instead: six wanted ships near B 7 and AB 1 a a (Kraits, Pythons, an Anaconda at 678,489 CR), paid on the 2nd kill, 7 Dec 12:03; 2.32M CR of vouchers in all | 4.5 | LTT 1289 | ✔ | 3,200 |
+| 7 | Scan ships and wakes in **Col 285 Sector XJ-O b20-4** — 11 scans (ships, low- and high-energy wakes; an FSD wake scanner is needed for high-energy wakes), data handed in to any system friendly to Aisling — at the nav beacon, paid 6 Dec 22:42 | 4.2 | Col 285 Sector XJ-O b20-4 | ✔ | 2,000 |
+| 8 | Hack holoscreens in the ports of **reinforcement** systems — 9, recon limpets — 10 hacks at Moosey's Rest, a relog after each, paid on the 9th (7 Dec 07:46). Peaceful Box Retreat (Coriolis) visited first | 4.7 | Shui Wei Sector TY-R b4-6 | ✔ | 2,400 |
+| 9 | Kill rival Power members in **Shui Wei Sector VT-R b4-5** — ships or people — Power emission and convoy distress signals, 10 Lavigny-Duval ships killed (murders, The 10th Legion; 52,500 CR fines paid at CD-71 123), paid 7 Dec 12:24 | 4.13 | Shui Wei Sector VT-R b4-5 | ✔ 8 / 8 | 4,800 |
+| 10 | Recover cargo in **Shui Wei Sector VT-R b4-5** — 10 research-operation containers (black boxes, personal effects, wreckage), delivered to **HIP 12766** (the screen shows 0 / 0) — 3 black boxes, 9 wreckage, 3 cryo pods handed in at **Regiomontanus Holdings**, paid 7 Dec 10:34 (Rank 65) | 4.4 | Shui Wei Sector VT-R b4-5 | ✔ | 3,600 |
 
 **Plan (3 Dec, three ships, three outings).** Spansh's Powerplay states lag behind the game (it
 still showed Untup as Patreus Exploited, yet the game treated it as acquisition on 2 Dec):
@@ -887,6 +888,23 @@ specific week — the week's progress lives in §1.*
         are active, but in Solo only their effect (the undermining) is visible, not their
         ships. Skip it (§2) — or, if a rival Power is listed, look for its ships at the
         signals above.
+- **Acquisition systems: Power conflict zones are the only reliable source** (journal study,
+  7 Dec). Untup (2 Dec) gave 11 kills in 15 min — not at the nav beacon (clean ships there) but
+  in **"Power conflict zone [medium intensity]"** signals at Untup A 4, full of *Lawless*
+  Li Yong-Rui and Torval ships (legal kills, no bounties). Elsewhere, rival ships in acquisition
+  systems are strays at Power emission signals (1 kill in ≈2 h, 7 Dec).
+  - **They are rare:** Power conflict zones showed in **6 of 261** acquisition systems visited
+    since September (Scorpii Sector HW-W b1-7, WZ-P a5-1, KC-V b2-7, HM-V b2-2 in mid-September;
+    Col 285 Sector TL-Y b16-3, 8 Oct; Untup, 2 Dec), and in 15 controlled systems.
+  - **No predictor found in the journal:** neither the number of Powers present nor
+    `PowerplayConflictProgress` separates them (Untup: Patreus 114 %, Li Yong-Rui 39 %; TL-Y
+    b16-3: only Winters at 1 %; QS-T b3-5 with Lavigny-Duval at 57 % had none on 7 Dec).
+  - **The honk reveals them:** in 16 of the 21 systems where they showed, the signals appeared
+    ≈10 s after the discovery scan (`FSSSignalDiscovered` `$Warzone_Powerplay_*`). Honk on
+    arrival, read the nav panel, and leave at once if none shows. Don't confuse them with
+    minor-faction war zones (plain "Zone de conflit", HIP 24542, 7 Dec).
+  - Spansh has no conflict-zone data, so plan a chain of low-security acquisition systems with
+    rivals present and honk each one.
 - **Pitfalls:**
   - **Every kill is a murder** for the system's authorities: 5,000 CR bounty per ship plus
     200 CR per assault (The 10th Legion, 17 Oct). You're **Wanted** in that system afterwards:

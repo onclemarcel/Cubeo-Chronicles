@@ -25,12 +25,12 @@
 | Inara role | Freelancer / Scientist |
 | Squadron | EliteCommanders |
 | Trade rank | **Elite III** (rank 11, 19 Oct 2026) — **63 %** toward Elite IV (2 Dec 21:40). Elite II on 9 Oct, Elite on 16 Sept |
-| Combat rank | **Expert** (since 14 Oct 2026, 23:17 UTC) — **88 %** toward Master (2 Dec 21:40) |
+| Combat rank | **Expert** (since 14 Oct 2026, 23:17 UTC) — **91 %** toward Master (7 Dec 13:39) |
 | Explorer rank | **Ranger** |
 | Exobiologist rank | **Directionless** — 20 % toward the next rank (2 Dec 21:40) |
 | Mercenary rank | **Mostly Defenceless** (since 29 Sept 2026) |
-| Imperial Navy rank | **Duke** (24 Nov 2026, 22:29 UTC — Prismatic Imperium courier mission, §4) — **21 %** toward Prince (2 Dec 21:40; 7 % on 28 Nov — ≈28M of donations 28 Nov–2 Dec, §4). Marquis on 9 Nov |
-| Power | Aisling Duval — pledged, **Rank 63 / 481,440 merits** (2 Dec 2026, 16:03 UTC) — rank 51 on 18 Nov, 52 on 20 Nov, 53 on 21 Nov, 54–56 on 22 Nov, 57 on 28 Nov, 58–59 on 29 Nov, 60 on 30 Nov, 61–63 on 2 Dec |
+| Imperial Navy rank | **Duke** (24 Nov 2026, 22:29 UTC — Prismatic Imperium courier mission, §4) — **27 %** toward Prince (7 Dec 13:39; 21 % on 2 Dec 21:40; 7 % on 28 Nov — ≈28M of donations 28 Nov–2 Dec, §4). Marquis on 9 Nov |
+| Power | Aisling Duval — pledged, **Rank 67 / 517,886 merits** (7 Dec 2026, 14:21 UTC) — 64 on 6 Dec, 65–67 on 7 Dec; rank 51 on 18 Nov, 52 on 20 Nov, 53 on 21 Nov, 54–56 on 22 Nov, 57 on 28 Nov, 58–59 on 29 Nov, 60 on 30 Nov, 61–63 on 2 Dec |
 | Home port | Cubeo — Medupe City |
 | Treasury | **≈4,925,200,000 CR** (2 Dec 2026, 21:40 UTC `LoadGame` 4,925.4M, then a 0.18M ship transfer; ≈472M less than 28 Nov — the Cornucopia, ≈441M hull and outfitting, §4; ≈28M of donations; ≈5.7M of ship transfers). 28 Nov: ≈5,396,900,000 CR (14:39 UTC `LoadGame`; ≈12M less than 22 Nov — ≈21M of donations 24–28 Nov, the Artemis G2 raise, mission pay back in). 22 Nov: ≈5,409,000,000 CR (22:44 UTC `LoadGame`; ≈63M spent since 19 Nov — donations, transfers, suit grades). 19 Nov: 5,471.9M, +268M since 18 Nov, most likely the CG 866 reward. CG rewards: 859 (170M), 860 (220M), 861 (200M), 862 (310M), 863 (140M), 864 (250M), 865 (220M) — `Community Goals.md` |
 | Game mode | Solo |
@@ -1614,6 +1614,38 @@ like a house, the first Gutamaya hauler, given the name that had waited on paper
 September. And the evening back home at Medupe City: a tea in the concourse, thinking of the
 old Type-9 — the Brick, ugly and faithful, that carried the CGs of her first autumn back — left
 in the hangar museum, never to fly again.
+
+### 6–7 December — Eight Assignments of Ten in Two Sessions; Rank 67 (journal-verified)
+
+Source: journal files of 6 Dec (21:58–22:44 UTC) and 7 Dec (07:21–14:46 UTC), Tonton Marcel's
+report. Week of the 3 Dec tick (`Powerplay Missions.md` §1).
+
+- **6 Dec, Dart:** 20 sealed contracts from Medupe City delivered at **West Market, Karsuki
+  Ti** (+2,000); 9 Karsuki Locusts bought there, sold at **Veles Veil, Col 285 Sector XJ-O
+  b20-4** (+2,000); ship scans at its nav beacon (+2,000); megaships at HIP 5623, Pira, Luphis
+  (**Rank 64**).
+- **7 Dec, Dart, Shui Wei:** 10 holoscreens at **Moosey's Rest** (TY-R b4-6), a relog after
+  each (+2,400, 07:46); Power emission signals in VT-R b4-5, hold full twice (pods and limpets
+  jettisoned), handed in at **Regiomontanus Holdings, HIP 12766**: 3 black boxes, 9 wreckage,
+  3 cryo pods (+3,600, **Rank 65**, 10:34). An NPC interdiction escaped on the way.
+- **7 Dec, Nemesis** (transferred to Dragoons Rest, VT-R b4-5, 1.19M CR): two Power convoy
+  distress signals and emission drops in VT-R b4-5 — **10 Lavigny-Duval ships** (murders, The
+  10th Legion) → **+4,800** (12:24), **Rank 66** at 10:56. Reinforcement bounties at **LTT 1289**
+  (Stronghold): six wanted ships, among them an Anaconda worth 678,489 CR → **+3,200** (12:03);
+  megaships on the way (Dasar loop, Rauraci, LTT 1289, Pangilagara, Mirolunts) → +2,400,
+  **Rank 67** (12:18). Vouchers cashed at Vishweswarayya Vision, CD-71 123: **2.32M CR**;
+  52,500 CR of fines paid.
+- **The two acquisition rows still open** (bounties 193,876 CR, 9 rival kills): ≈2 h across
+  twenty acquisition systems with Lavigny-Duval present, honked each time — no Power conflict
+  zone anywhere, one Lavigny-Duval Eagle killed at a Power emission signal in Col 285 Sector
+  HR-S b18-4 (1/9). The Marco Polo transferred home from ICZ KR-V b2-1. Weapons-fire signals
+  showing in **Shui Wei Sector UY-R b4-2** at 14:46. Lesson in card 4.13.
+- Merits 481,440 → **517,886** since the tick; treasury ≈4,926M CR (7 Dec `LoadGame`).
+
+**Raw material for future `Logbook.md` days:** a Courier pilot who relogs her way through ten
+screens; the Nemesis back in the Legion's system she first bled in October, convoys broken one
+after another; and the afternoon of the long hunt — twenty empty systems, a single Eagle by a
+wreck, the Princess's war nowhere to be found.
 
 ---
 
