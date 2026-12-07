@@ -899,6 +899,12 @@ specific week — the week's progress lives in §1.*
   - **No predictor found in the journal:** neither the number of Powers present nor
     `PowerplayConflictProgress` separates them (Untup: Patreus 114 %, Li Yong-Rui 39 %; TL-Y
     b16-3: only Winters at 1 %; QS-T b3-5 with Lavigny-Duval at 57 % had none on 7 Dec).
+    **A rival far ahead doesn't help either** (Tonton Marcel's test, 7 Dec afternoon, Marco Polo):
+    ICZ DB-X c1-22 (Li Yong-Rui 75 %), CPD-52 12154 (Patreus 47 %), Ceti Sector EW-V b2-4
+    (Antal 55 %), Menkalinan (six Powers, Archer 61 %), Puppis Sector BA-A d67 (Li Yong-Rui
+    68 %) — honked, plenty of emissions and convoy dispersals, no Power conflict zone. **Untup
+    has left acquisition** since (Patreus was over 100 % on 2 Dec): its zones were probably the
+    last fight before the flip, which would make them short-lived wherever they appear.
   - **The honk reveals them:** in 16 of the 21 systems where they showed, the signals appeared
     ≈10 s after the discovery scan (`FSSSignalDiscovered` `$Warzone_Powerplay_*`). Honk on
     arrival, read the nav panel, and leave at once if none shows. Don't confuse them with

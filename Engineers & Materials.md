@@ -23,7 +23,7 @@ by the game at all are marked "—".*
 | The Dweller (Wyrd) | Ship | **Unlocked, G5** (15 Oct, Nemesis distributor and lasers) | Distributor, lasers | Done |
 | Juri Ishmaak | Ship | **Unlocked, G1** | Not in the plan yet | Role undecided (§5.6) |
 | Tod McQuinn (Wolf 397) | Ship | **Unlocked, G5** (unlocked 17 Oct 2026; G5 on 19 Oct — four Nemesis multi-cannons Overcharged G5) | Multi-cannons; opens Jean → Vatermann | Done |
-| Liz Ryder | Ship | Known | Dart missiles (annex A2); opens Hera Tani | Not yet invited (referral from McQuinn — conditions to check in the engineer panel) |
+| Liz Ryder (Eurybia) | Ship | Known (7 Dec 2026) | Dart missiles (annex A2); opens Hera Tani | **Faction: Eurybia Blue Mafia** (controls Eurybia, anarchy, 30.6 %). Commonly listed: invited at *Friendly* with Eurybia Blue Mafia, unlocked with 200 Landmines — check the engineer panel. Reputation work started 7 Dec (fleet called to Eurybia) |
 | Lei Cheung (Laksak) | Ship | **Unlocked, G5** (30 Sept 2026; Nemesis Prismatic Reinforced G5 + Hi-Cap, 13 Nov) | Shields, boosters (Brick V2 step 5, Pacifier, Phase 4 Prismatics) | Done |
 | Selene Jean | Ship | **Invited** (19 Oct 2026) | Hull & armour | Unlock: 500 t mined, 10 Painite |
 | Petra Olmanova | Ship | **Invited** (19 Oct 2026, via McQuinn) | Armour, hull, chaff, heat sinks (role to confirm) | Unlock conditions to check |
@@ -85,7 +85,13 @@ UTC (state, not the reveal *chain* — Frontier doesn't log which engineer revea
       mined, 10 Painite. She opens **Didi Vatermann** (boosters G5), still unlisted (Brick V2
       "beyond 90 %" chain, `Shipyard.md`).
 - [ ] **Hera Tani** (power plant G5) — still unlisted; the route goes through **Liz Ryder**
-      (Known), to verify.
+      (Known), to verify. Worth it now: a G5 Overcharged plant could let the **Cornucopia** run a
+      smaller, lighter power plant (`Shipyard.md`). Commonly listed for Tani: Imperial Navy rank
+      and 50 Kamitra Cigars — check the panel once Liz Ryder is unlocked.
+- [ ] **Liz Ryder** (Eurybia) — **started 7 Dec 2026:** reputation with **Eurybia Blue Mafia**
+      (the system's controlling faction; Eurybia is anarchy, Lavigny-Duval Exploited). Missions
+      for the faction at Chris & Silvia's Paradise Hideout: trade, on foot, bounty and megaship
+      missions. Independent reputation 0 % (7 Dec). Then the unlock item (see §1).
 - [ ] **Zacariah Nemo** and **Marco Qwent** — both **Known** (revealed by Martuuk); Qwent opens
       Professor Palin (thrusters G5, the Nemesis handling plan). Read the invitation conditions
       in the engineer panel.
@@ -168,7 +174,8 @@ delivery that reveals the next one.*
   e.g. `--item push`, `--item geneticrepair`.
 - Colonia (Baltanos, Eleanor Bresa, Rosa Dayette, then Yi Shen): out of range, 22,000 ly.
 - Also flagging: **Liz Ryder** (ship engineer, missile specialist — needed for the Dart's "High
-  Capacity" missile blueprint, annex A2) is likewise only "Known," not yet invited.
+  Capacity" missile blueprint, annex A2) is likewise only "Known," not yet invited — Blue
+  Mafia reputation under way since 7 Dec (above).
 
 **Phase 3** (moved from §5.4)
 

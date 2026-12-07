@@ -1615,9 +1615,9 @@ September. And the evening back home at Medupe City: a tea in the concourse, thi
 old Type-9 — the Brick, ugly and faithful, that carried the CGs of her first autumn back — left
 in the hangar museum, never to fly again.
 
-### 6–7 December — Eight Assignments of Ten in Two Sessions; Rank 67 (journal-verified)
+### 6–7 December — Eight Assignments of Ten, Rank 67; Off to Eurybia for the Blue Mafia (journal-verified)
 
-Source: journal files of 6 Dec (21:58–22:44 UTC) and 7 Dec (07:21–14:46 UTC), Tonton Marcel's
+Source: journal files of 6 Dec (21:58–22:44 UTC) and 7 Dec (07:21–15:35 UTC), Tonton Marcel's
 report. Week of the 3 Dec tick (`Powerplay Missions.md` §1).
 
 - **6 Dec, Dart:** 20 sealed contracts from Medupe City delivered at **West Market, Karsuki
@@ -1642,10 +1642,24 @@ report. Week of the 3 Dec tick (`Powerplay Missions.md` §1).
   showing in **Shui Wei Sector UY-R b4-2** at 14:46. Lesson in card 4.13.
 - Merits 481,440 → **517,886** since the tick; treasury ≈4,926M CR (7 Dec `LoadGame`).
 
+- **Afternoon, Marco Polo** (swapped at L'heritage De Pierre, ICZ KR-V b2-1, after two
+  donations to Rajito Crimson Legal Network): a long hop through other Powers' acquisition
+  systems, each with a rival far over the others (ICZ DB-X c1-22, CPD-52 12154, Ceti Sector
+  EW-V b2-4, Menkalinan, Puppis Sector BA-A d67) — still no Power conflict zone (card 4.13).
+  Untup has left acquisition. In **Puppis Sector BA-A d67**, two emission signals spawned by
+  **Eurybia Blue Mafia** — the faction behind **Liz Ryder**'s invitation. Next jump:
+  **Eurybia** (anarchy, Lavigny-Duval Exploited, Blue Mafia in control at 30.6 %), docked at
+  **Chris & Silvia's Paradise Hideout** (15:29); the Dart (29,873 CR), the Nemesis (2.57M) and
+  the **Cornucopia** (4.88M, from Cubeo) called in for a few days of Blue Mafia missions —
+  trade, on foot, bounties, megaships (`Engineers & Materials.md`). Note: Eurybia is anarchy,
+  so kills there earn no bounty vouchers; take the faction's bounty *missions* instead.
+
 **Raw material for future `Logbook.md` days:** a Courier pilot who relogs her way through ten
 screens; the Nemesis back in the Legion's system she first bled in October, convoys broken one
 after another; and the afternoon of the long hunt — twenty empty systems, a single Eagle by a
-wreck, the Princess's war nowhere to be found.
+wreck, the Princess's war nowhere to be found. Then a name on a signal that rings a bell —
+the Blue Mafia — and a detour to an anarchy port where a missile-maker keeps her workshop: the
+whole fleet summoned to a lawless system, to make friends with gangsters.
 
 ---
 
